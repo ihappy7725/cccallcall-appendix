@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,7 +48,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Va
       <span class="logochip"><img class="cc" src="assets/cccallcall.png" alt="시시콜콜"></span>
     </div>
     <h1>AICC 프로젝트 <b>부록</b></h1>
-    <p>한국무역협회 트레이드콜센터 AICC 프로토타입 '시시콜콜' 최종 발표의 근거 자료와 세부 결과 12건</p>
+    <p>한국무역협회 트레이드콜센터 AICC 프로토타입 '시시콜콜' 최종 발표의 근거 자료와 세부 결과 12건, 6개 분류</p>
     <div class="meta"><span>무역 AX마스터 2기 1조</span><span>2026.11.20 ~ 12.16</span></div>
   </div>
 </header>
@@ -61,16 +61,23 @@ nav .scroll{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px;max-width:1080
 nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 12px;border-radius:99px;background:var(--soft)}
 nav a:hover,nav a:focus-visible{background:var(--blue);color:#fff;outline:none}
 nav a b{color:var(--blue);margin-right:4px}nav a:hover b,nav a:focus-visible b{color:#fff}
-@media(max-width:560px){nav .scroll{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px 12px}nav a{font-size:13px;padding:8px 6px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:36px}}
+@media(max-width:560px){nav .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:10px 12px}nav a{font-size:13px;padding:8px 6px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:36px}}
 </style>
-<nav aria-label="부록 목록"><div class="scroll">
-<a href="#a1"><b>1</b>경쟁사 분석</a><a href="#a2"><b>2</b>기술 스택</a><a href="#a3"><b>3</b>채점표</a><a href="#a4"><b>4</b>모델 비교</a><a href="#a5"><b>5</b>음성 엔진</a><a href="#a6"><b>6</b>용어 보정</a><a href="#a7"><b>7</b>RAG 결과</a><a href="#a8"><b>8</b>자동 시험</a><a href="#a9"><b>9</b>숫자 근거</a><a href="#a10"><b>10</b>기술 선정</a><a href="#a11"><b>11</b>팀 운영</a><a href="#a12"><b>12</b>통화 연결 구조</a>
+<nav aria-label="부록 분류"><div class="scroll">
+<a href="#g1"><b>01</b>경쟁사 분석</a><a href="#g2"><b>02</b>기술</a><a href="#g5"><b>03</b>성과 지표 · 모델 비교</a><a href="#g3"><b>04</b>음성</a><a href="#g4"><b>05</b>답변</a><a href="#g6"><b>06</b>팀 운영</a>
 </div></nav>
 
 <style>
-main.wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-@media(max-width:900px){main.wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){main.wrap{gap:12px;padding-top:16px;padding-left:12px;padding-right:12px}.ap{padding:10px;gap:8px;border-radius:14px}.ap h2{font-size:15px}.ap .lead{font-size:13px;line-height:1.4}.no{font-size:13px}}
+main.wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px;align-items:start}
+.grp{grid-column:span var(--n)}
+.gh{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding-bottom:12px;border-bottom:2px solid var(--blue)}
+.gn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;font-size:16px}
+.gh h2{margin:0;font-size:22px;line-height:1.3}.gh p{margin:2px 0 0;font-size:14px;color:var(--sub)}
+.gc{margin-left:auto;flex:none;font-size:13px;font-weight:700;color:var(--deep);background:var(--soft);border-radius:99px;padding:4px 10px}
+.cards{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:18px}
+.gh{min-height:92px;align-items:flex-start}.gh .gc{margin-top:8px}
+@media(max-width:900px){main.wrap{grid-template-columns:minmax(0,1fr);gap:28px}.grp{grid-column:auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.gh{min-height:0}}
+@media(max-width:560px){main.wrap{padding-left:12px;padding-right:12px}.gh{gap:10px}.gn{width:34px;height:34px;font-size:14px}.gh h2{font-size:18px}.gh p{font-size:13px}.cards{gap:12px}.ap{padding:10px;gap:8px;border-radius:14px}.ap h3{font-size:15px}.ap .lead{font-size:13px;line-height:1.4}.no{font-size:13px}}
 .ap .pdf{display:none}
 .pdf{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
 .pdf a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:var(--blue);color:#fff}
@@ -85,8 +92,8 @@ main.wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-column
 .ap button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .ap img{display:block;width:100%;height:auto;aspect-ratio:4/3}
 .no{color:var(--blue);font-weight:800;font-size:15px}
-.ap h2{font-size:19px;line-height:1.25;margin:2px 0 6px}
-#lbt h2{font-size:24px;line-height:1.25;margin:4px 0 8px}
+.ap h3{font-size:17px;line-height:1.25;margin:2px 0 6px}
+#lbt h3{font-size:24px;line-height:1.25;margin:4px 0 8px}
 .ap .lead{margin:0;font-size:15px;font-weight:600;color:var(--deep)}
 #lbt .lead{margin:0 0 12px;font-weight:600;color:var(--deep)}
 :root[data-theme=dark] .ap .lead,:root[data-theme=dark] #lbt .lead{color:#6fb0ff}
@@ -97,70 +104,94 @@ main.wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-column
 </style>
 <main class="wrap">
 
+<section class="grp" id="g1" style="--n:1" aria-labelledby="g1t">
+<div class="gh"><span class="gn">01</span><div><h2 id="g1t">경쟁사 분석</h2><p>국내외 AICC 사례와 시사점</p></div><span class="gc">1건</span></div>
+<div class="cards">
 <section class="ap" id="a1"><button data-i="01" aria-label="부록 1 슬라이드 크게 보기"><img src="img/appendix-01.jpg" alt="부록 1 경쟁사 분석 보고서 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 1</div><h2>경쟁사 분석 보고서</h2><p class="lead">상담 요약 자동화를 통한 후처리 업무 단축</p>
+<div class="no">부록 1</div><h3>경쟁사 분석 보고서</h3><p class="lead">상담 요약 자동화를 통한 후처리 업무 단축</p>
 <ul><li>국민건강보험공단: 상담 유형 934개 중 쉬운 200개만 AI 담당</li><li>협회 가상 상담 이력 970건 중 68.4%가 매뉴얼만으로 응답 가능</li><li>성공 사례 공통점: 반복 문의 중심 적용, 매뉴얼 기반 답변, 상담사 연결 경로 유지</li></ul>
 <p class="src">원문: AI 콜센터 경쟁사 분석 보고서 (15쪽, 2026.11.)</p>
 <p class="pdf"><a href="docs/appendix1-competitor-analysis.pdf" target="_blank" rel="noopener">원문 PDF 보기</a><small>새 창에서 열리며, PDF 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
+</div>
+</section>
 
+<section class="grp" id="g2" style="--n:3" aria-labelledby="g2t">
+<div class="gh"><span class="gn">02</span><div><h2 id="g2t">기술</h2><p>서비스 구성, 통화 연결 구조, 기술 선정·검증 과정</p></div><span class="gc">3건</span></div>
+<div class="cards">
 <section class="ap" id="a2"><button data-i="02" aria-label="부록 2 슬라이드 크게 보기"><img src="img/appendix-02.jpg" alt="부록 2 전체 기술 스택 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 2</div><h2>전체 기술 스택</h2><p class="lead">AICC 서비스 구성과 적용 기술</p>
+<div class="no">부록 2</div><h3>전체 기술 스택</h3><p class="lead">AICC 서비스 구성과 적용 기술</p>
 <ul><li>음성 통화: Pipecat + Daily(WebRTC), 말끝 감지 Silero VAD</li><li>음성 인식 CLOVA Speech, 음성 합성 ElevenLabs, 장애 시 예비 엔진 자동 전환</li><li>AI 모델: 분류 gpt-6-luna, 답변 gpt-6.1-terra, 후처리 Claude Sonnet 5.5</li><li>답변 흐름 LangGraph 4단계, FAQ 카드 861장 우선 확인</li><li>Supabase, FastAPI, React 대시보드</li></ul>
 <p class="src">12/10 전체 흐름 측정 기준 조합</p></div></section>
+<section class="ap" id="a12"><button data-i="12" aria-label="부록 12 슬라이드 크게 보기"><img src="img/appendix-12.jpg" alt="부록 12 통화 연결 구조 슬라이드" loading="lazy"></button><div>
+<div class="no">부록 12</div><h3>통화 연결 구조</h3><p class="lead">통화 한 건의 흐름, Pipecat 현재 연결</p>
+<ul><li>손님 통화 페이지 → Pipecat Cloud AI 봇(말끝 감지 → 받아쓰기 → 답 만들기 → 음성 만들기)</li><li>Daily 통화방에 손님·AI 봇·상담사가 함께 참가, 상담사는 대시보드에서 전화받기</li><li>운영 시 대표번호 → SIP 회선만 추가, 봇·상담사 연결 구조는 그대로</li></ul>
+<p class="src">2026.12.14 기준</p></div></section>
+<section class="ap" id="a10"><button data-i="10" aria-label="부록 10 슬라이드 크게 보기"><img src="img/appendix-10.jpg" alt="부록 10 기술 선정 및 검증 과정 슬라이드" loading="lazy"></button><div>
+<div class="no">부록 10</div><h3>기술 선정 및 검증 과정</h3><p class="lead">직접 비교 기반 선정, 개선 실험 282회</p>
+<ul><li>음성 인식 5종 비교, 목표 충족은 CLOVA Speech 1종</li><li>매뉴얼 검색: 결합 검색이 0.9%p 높지만 효과가 작아 BM25 단독 사용</li><li>자동 시험 성공률 12/8 52% → 12/11 76% (12/10 시험지 변경)</li></ul>
+<p class="src">모두 참고용 측정</p></div></section>
+</div>
+</section>
 
+<section class="grp" id="g5" style="--n:4" aria-labelledby="g5t">
+<div class="gh"><span class="gn">03</span><div><h2 id="g5t">성과 지표 · 모델 비교</h2><p>성능 지표 채점, 모델별 비교, 자동 시험, 비용·효과 숫자 근거</p></div><span class="gc">4건</span></div>
+<div class="cards">
 <section class="ap" id="a3"><button data-i="03" aria-label="부록 3 슬라이드 크게 보기"><img src="img/appendix-03.jpg" alt="부록 3 M01~M11 채점표 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 3</div><h2>M01~M11 채점표</h2><p class="lead">지표별 목표와 채점 방법</p>
+<div class="no">부록 3</div><h3>M01~M11 채점표</h3><p class="lead">지표별 목표와 채점 방법</p>
 <ul><li>협회 지표 11종의 목표, 결과 범위, 채점 방법, 측정 데이터</li><li>상담 문제지 300건, 질문 75건, 요약 문제지 80건, 적대·거부 24건 등</li><li>후보 모델 4종(Luna, Terra, Haiku, Sonnet) 결과 범위</li></ul>
 <p class="src">2026.12.14 초안, 참고용</p></div></section>
-
 <section class="ap" id="a4"><button data-i="04" aria-label="부록 4 슬라이드 크게 보기"><img src="img/appendix-04.jpg" alt="부록 4 모델별 비교 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 4</div><h2>모델별 비교</h2><p class="lead">모델 4종 비교, 전 지표 우위 모델 부재</p>
+<div class="no">부록 4</div><h3>모델별 비교</h3><p class="lead">모델 4종 비교, 전 지표 우위 모델 부재</p>
 <ul><li>선정 규칙: 목표 통과 → 비용 → 속도 순서</li><li>답변 1건 비용: Luna $0.0002 ~ Sonnet $0.0081</li><li>답변 속도 중앙값: Luna 1.71초 ~ Haiku 3.08초</li></ul>
 <p class="src">2026.12.14 초안, 참고용 · 비용과 속도는 답변 단계 75문항 기준</p></div></section>
-
-<section class="ap" id="a5"><button data-i="05" aria-label="부록 5 슬라이드 크게 보기"><img src="img/appendix-05.jpg" alt="부록 5 음성 엔진 선정 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 5</div><h2>음성 엔진 선정 결과</h2><p class="lead">음성 인식 CLOVA Speech, 음성 합성 ElevenLabs</p>
-<ul><li>CLOVA Speech 오류율 5.8%, 목표(10% 이하)를 충족한 유일한 엔진</li><li>음성 28개 비교 후 ElevenLabs 선정, 청취 평가 4.00점(5점 만점), 첫 음성 0.39초</li><li>장애 발생 시 타사 엔진으로 자동 전환</li></ul>
-<p class="src">원문: AI 음성엔진 선정결과보고 (15쪽, 2026.12.3)</p>
-<p class="pdf"><a href="docs/appendix5-voice-engine.pdf" target="_blank" rel="noopener">선정결과보고 PDF</a><a href="docs/appendix5-stt-comparison.pdf" target="_blank" rel="noopener">STT 비교 채점 PDF</a><a href="docs/appendix5-stt-results.csv" download>STT 엔진 결과 CSV</a><a href="docs/appendix5-tts-scores.csv" download>TTS 평가 점수 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
-
-<section class="ap" id="a6"><button data-i="06" aria-label="부록 6 슬라이드 크게 보기"><img src="img/appendix-06.jpg" alt="부록 6 무역 용어 인식 보정 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 6</div><h2>무역 용어 인식 보정 결과</h2><p class="lead">용어 힌트와 사전 보정을 통한 인식률 향상</p>
-<ul><li>문제: ABTC, TradePro, APEC 등 협회 용어 오인식</li><li>받아쓰기 전 용어 힌트, 받아쓰기 후 사전 보정(용어 66개, 틀리기 쉬운 표기 189개)</li><li>남은 과제: 실제 발화를 다른 낱말로 바꾸는 사례 보완</li></ul>
-<p class="src">원문: 협회 용어 인식 보정 결과 보고 (7쪽, 2026.12.4) · 상담 녹음 69발화 측정 참고값</p>
-<p class="pdf"><a href="docs/appendix6-term-correction.pdf" target="_blank" rel="noopener">용어 인식 보정 결과 보고 PDF</a><a href="docs/appendix6-term-dictionary-report.pdf" target="_blank" rel="noopener">용어 사전·읽는 말 보고서 PDF</a><a href="docs/appendix6-term-measurement.pdf" target="_blank" rel="noopener">용어 보정 측정 화면 PDF</a><a href="docs/appendix6-term-summary.csv" download>정리 요약 CSV</a><a href="docs/appendix6-stt-term-dictionary.csv" download>STT 용어 사전 CSV</a><a href="docs/appendix6-tts-reading-rules.csv" download>TTS 읽는 말 CSV</a><a href="docs/appendix6-listening-test.csv" download>듣기 시험 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
-
-<section class="ap" id="a7"><button data-i="07" aria-label="부록 7 슬라이드 크게 보기"><img src="img/appendix-07.jpg" alt="부록 7 RAG 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 7</div><h2>RAG 결과</h2><p class="lead">매뉴얼 기반 답변, 협회 기준 70% 초과 달성</p>
-<ul><li>지어낸 답과 틀린 숫자 0건 (개발에 쓰지 않은 시험용 상담 기록 432건)</li><li>남은 과제: 오답 대부분이 정답 근거 검색 실패</li><li>본문 수치(12/14 모델 4종 재비교)와 측정 조건이 달라 값 차이 있음</li></ul>
-<p class="src">원문: 답변파트 결과보고서 M05·M06 (10쪽, 2026.12.10) · RAG 고도화 작업 로그</p>
-<p class="pdf"><a href="docs/appendix7-rag-report.pdf" target="_blank" rel="noopener">답변파트 결과보고서 PDF</a><a href="docs/appendix7-rag-log.html" target="_blank" rel="noopener">RAG 고도화 작업 로그</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
-
 <section class="ap" id="a8"><button data-i="08" aria-label="부록 8 슬라이드 크게 보기"><img src="img/appendix-08.jpg" alt="부록 8 자동 시험 루프 고도화 과정 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 8</div><h2>자동 시험 루프 고도화 과정</h2><p class="lead">자동 시험 반복을 통한 문제 발견과 개선</p>
+<div class="no">부록 8</div><h3>자동 시험 루프 고도화 과정</h3><p class="lead">자동 시험 반복을 통한 문제 발견과 개선</p>
 <ul><li>AI 손님 전화 → 실제 봇 코드 응대 → AI 채점 → 수정 후 재측정</li><li>시나리오 131개: 연습용 65개로 개선, 시험용 66개는 마지막 1회만 사용</li><li>12/11 기준 시험용 66통 중 50통 성공</li></ul>
 <p class="src">원문: AI 상담봇 자동시험 고도화 보고서 (7쪽, 2026.12.12) · 참고용 측정</p>
 <p class="pdf"><a href="docs/appendix8-auto-test.pdf" target="_blank" rel="noopener">원문 PDF 보기</a><small>새 창에서 열리며, PDF 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
-
 <section class="ap" id="a9"><button data-i="09" aria-label="부록 9 슬라이드 크게 보기"><img src="img/appendix-09.jpg" alt="부록 9 숫자의 근거와 출처 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 9</div><h2>숫자의 근거와 출처</h2><p class="lead">본문 수치의 근거와 출처</p>
+<div class="no">부록 9</div><h3>숫자의 근거와 출처</h3><p class="lead">본문 수치의 근거와 출처</p>
 <ul><li>상담사 월 임금 232만 원(고용24 구인 제시임금), 사업주 부담률 19.77%, 월 19.2일</li><li>AI 1건 비용 약 85원: AI 단독 종결 36건 사용량 × 단가 (12/13)</li><li>자동 종결 가능률 33.9%: 협회 상담 이력 180건 중 61건 (12/10)</li><li>상담사 16명은 산정용 가정값 (협회 확인 필요)</li></ul>
 <p class="src">연간 업무 가치 약 1.75억 원 = 하루 270콜 × (2,890원 − 85원) × 230.4일</p></div></section>
+</div>
+</section>
 
-<section class="ap" id="a10"><button data-i="10" aria-label="부록 10 슬라이드 크게 보기"><img src="img/appendix-10.jpg" alt="부록 10 기술 선정 및 검증 과정 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 10</div><h2>기술 선정 및 검증 과정</h2><p class="lead">직접 비교 기반 선정, 개선 실험 282회</p>
-<ul><li>음성 인식 5종 비교, 목표 충족은 CLOVA Speech 1종</li><li>매뉴얼 검색: 결합 검색이 0.9%p 높지만 효과가 작아 BM25 단독 사용</li><li>자동 시험 성공률 12/8 52% → 12/11 76% (12/10 시험지 변경)</li></ul>
-<p class="src">모두 참고용 측정</p></div></section>
+<section class="grp" id="g3" style="--n:2" aria-labelledby="g3t">
+<div class="gh"><span class="gn">04</span><div><h2 id="g3t">음성</h2><p>통화 인입 · 음성 인식(STT) · 음성 합성(TTS), 무역 용어 보정</p></div><span class="gc">2건</span></div>
+<div class="cards">
+<section class="ap" id="a5"><button data-i="05" aria-label="부록 5 슬라이드 크게 보기"><img src="img/appendix-05.jpg" alt="부록 5 음성 엔진 선정 결과 슬라이드" loading="lazy"></button><div>
+<div class="no">부록 5</div><h3>음성 엔진 선정 결과</h3><p class="lead">음성 인식 CLOVA Speech, 음성 합성 ElevenLabs</p>
+<ul><li>CLOVA Speech 오류율 5.8%, 목표(10% 이하)를 충족한 유일한 엔진</li><li>음성 28개 비교 후 ElevenLabs 선정, 청취 평가 4.00점(5점 만점), 첫 음성 0.39초</li><li>장애 발생 시 타사 엔진으로 자동 전환</li></ul>
+<p class="src">원문: AI 음성엔진 선정결과보고 (15쪽, 2026.12.3)</p>
+<p class="pdf"><a href="docs/appendix5-voice-engine.pdf" target="_blank" rel="noopener">선정결과보고 PDF</a><a href="docs/appendix5-stt-comparison.pdf" target="_blank" rel="noopener">STT 비교 채점 PDF</a><a href="docs/appendix5-stt-results.csv" download>STT 엔진 결과 CSV</a><a href="docs/appendix5-tts-scores.csv" download>TTS 평가 점수 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
+<section class="ap" id="a6"><button data-i="06" aria-label="부록 6 슬라이드 크게 보기"><img src="img/appendix-06.jpg" alt="부록 6 무역 용어 인식 보정 결과 슬라이드" loading="lazy"></button><div>
+<div class="no">부록 6</div><h3>무역 용어 인식 보정 결과</h3><p class="lead">용어 힌트와 사전 보정을 통한 인식률 향상</p>
+<ul><li>문제: ABTC, TradePro, APEC 등 협회 용어 오인식</li><li>받아쓰기 전 용어 힌트, 받아쓰기 후 사전 보정(용어 66개, 틀리기 쉬운 표기 189개)</li><li>남은 과제: 실제 발화를 다른 낱말로 바꾸는 사례 보완</li></ul>
+<p class="src">원문: 협회 용어 인식 보정 결과 보고 (7쪽, 2026.12.4) · 상담 녹음 69발화 측정 참고값</p>
+<p class="pdf"><a href="docs/appendix6-term-correction.pdf" target="_blank" rel="noopener">용어 인식 보정 결과 보고 PDF</a><a href="docs/appendix6-term-dictionary-report.pdf" target="_blank" rel="noopener">용어 사전·읽는 말 보고서 PDF</a><a href="docs/appendix6-term-measurement.pdf" target="_blank" rel="noopener">용어 보정 측정 화면 PDF</a><a href="docs/appendix6-term-summary.csv" download>정리 요약 CSV</a><a href="docs/appendix6-stt-term-dictionary.csv" download>STT 용어 사전 CSV</a><a href="docs/appendix6-tts-reading-rules.csv" download>TTS 읽는 말 CSV</a><a href="docs/appendix6-listening-test.csv" download>듣기 시험 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
+</div>
+</section>
 
+<section class="grp" id="g4" style="--n:1" aria-labelledby="g4t">
+<div class="gh"><span class="gn">05</span><div><h2 id="g4t">답변</h2><p>매뉴얼 검색(RAG) 기반 답변</p></div><span class="gc">1건</span></div>
+<div class="cards">
+<section class="ap" id="a7"><button data-i="07" aria-label="부록 7 슬라이드 크게 보기"><img src="img/appendix-07.jpg" alt="부록 7 RAG 결과 슬라이드" loading="lazy"></button><div>
+<div class="no">부록 7</div><h3>RAG 결과</h3><p class="lead">매뉴얼 기반 답변, 협회 기준 70% 초과 달성</p>
+<ul><li>지어낸 답과 틀린 숫자 0건 (개발에 쓰지 않은 시험용 상담 기록 432건)</li><li>남은 과제: 오답 대부분이 정답 근거 검색 실패</li><li>본문 수치(12/14 모델 4종 재비교)와 측정 조건이 달라 값 차이 있음</li></ul>
+<p class="src">원문: 답변파트 결과보고서 M05·M06 (10쪽, 2026.12.10) · RAG 고도화 작업 로그</p>
+<p class="pdf"><a href="docs/appendix7-rag-report.pdf" target="_blank" rel="noopener">답변파트 결과보고서 PDF</a><a href="docs/appendix7-rag-log.html" target="_blank" rel="noopener">RAG 고도화 작업 로그</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
+</div>
+</section>
+
+<section class="grp" id="g6" style="--n:1" aria-labelledby="g6t">
+<div class="gh"><span class="gn">06</span><div><h2 id="g6t">팀 운영</h2><p>17일간 역할 분담과 협업</p></div><span class="gc">1건</span></div>
+<div class="cards">
 <section class="ap" id="a11"><button data-i="11" aria-label="부록 11 슬라이드 크게 보기"><img src="img/appendix-11.jpg" alt="부록 11 팀 운영 및 협업 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 11</div><h2>팀 운영 및 협업</h2><p class="lead">17일간 5명의 단계별 분담과 통합</p>
+<div class="no">부록 11</div><h3>팀 운영 및 협업</h3><p class="lead">17일간 5명의 단계별 분담과 통합</p>
 <ul><li>개발 기간 17일 (11/26~12/12), main 커밋 1,205건, 병합 PR 265건</li><li>장희주(PM): 전 과정 연결, 본인확인, 배포</li><li>이나원: 음성 · 이현경: 분류·보안 · 정주연: 매뉴얼 답변 · 황주현: 대시보드</li></ul>
 <p class="src">전 단계 우선 연결 후 측정과 수정 반복</p></div></section>
-
-<section class="ap" id="a12"><button data-i="12" aria-label="부록 12 슬라이드 크게 보기"><img src="img/appendix-12.jpg" alt="부록 12 통화 연결 구조 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 12</div><h2>통화 연결 구조</h2><p class="lead">통화 한 건의 흐름, Pipecat 현재 연결</p>
-<ul><li>손님 통화 페이지 → Pipecat Cloud AI 봇(말끝 감지 → 받아쓰기 → 답 만들기 → 음성 만들기)</li><li>Daily 통화방에 손님·AI 봇·상담사가 함께 참가, 상담사는 대시보드에서 전화받기</li><li>운영 시 대표번호 → SIP 회선만 추가, 봇·상담사 연결 구조는 그대로</li></ul>
-<p class="src">2026.12.14 기준</p></div></section>
+</div>
+</section>
 
 </main>
 
@@ -170,7 +201,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 footer img{height:22px;width:auto;display:block}
 footer .lg{display:flex;gap:10px;align-items:center}
 dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);width:100%;max-height:94vh;overflow:auto}
-@media(max-width:560px){dialog{max-width:100vw;max-height:100vh;margin:0;height:100%}dialog form{position:sticky;top:8px;z-index:1;padding:8px 8px 0}#lbt h2{font-size:20px}}
+@media(max-width:560px){dialog{max-width:100vw;max-height:100vh;margin:0;height:100%}dialog form{position:sticky;top:8px;z-index:1;padding:8px 8px 0}#lbt h3{font-size:20px}}
 dialog::backdrop{background:rgba(8,14,26,.86)}
 dialog img{display:block;width:100%;height:auto;border-radius:10px}
 .lbbox{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start;background:var(--card);color:var(--ink);border-radius:16px;padding:20px}
