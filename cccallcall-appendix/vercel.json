@@ -1,0 +1,12 @@
+{
+  "headers": [
+    {
+      "source": "/docs/(.*)\\.csv",
+      "headers": [{ "key": "Content-Type", "value": "text/csv; charset=utf-8" }]
+    },
+    {
+      "source": "/(img|assets|docs)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+    }
+  ]
+}

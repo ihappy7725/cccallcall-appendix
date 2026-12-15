@@ -1,0 +1,11 @@
+﻿음성 용어 보정 정리 (NW 나원),
+기준일,2026-12-10
+구분,내용
+STT 용어 사전,modules/voice/pipecat/term_dict.csv · 받아쓴 손님 말을 매뉴얼 표기로 바로잡음
+STT 용어 수,67개 (12/10 CAD 1개 추가)
+TTS 읽는 말,modules/voice/pipecat/tts_read.csv · TTS 엔진에 넘기기 직전에만 읽는 말로 바꿈(화면·기록 글은 그대로)
+TTS 규칙 수,22개 (word 11 · unit 11) · 사용 21 / 끔 1
+듣기 시험,ElevenLabs Anna Kim(eleven_v4_turbo)으로 시험 문장 12개 A(원문)·B(변환) 비교
+확인된 결과,kita.net은 원문(키타점넷)이 나음 → 끔 / RCEP→알셉은 알쎕으로 들려 유지
+남은 일,01·02·05~11번 A·B 비교 결과 정리 후 원문이 괜찮은 규칙은 bot_use=N
+노란 칸,12/10에 새로 넣거나 바꾼 줄
