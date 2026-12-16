@@ -6,10 +6,10 @@ HTML·이미지·PDF만 있는 정적 사이트입니다. 빌드 과정과 환�
 
 | 경로 | 내용 |
 |---|---|
-| `index.html` | 부록 12건 카드, 상세 팝업 |
-| `img/` | 발표 슬라이드 부록 12장 캡처 (appendix-01~12.jpg) |
+| `index.html` | 분야별 통합 부록 6개 카드, 주제별로 재구성한 본문 팝업 |
+| `img/` | 기존 발표 자료 보관 및 최종 모델 시험 원표 (appendix-04.jpg) |
 | `docs/` | 원문 보고서 PDF, CSV, RAG 작업 로그 HTML |
-| `assets/` | 로고(kita.png, cccallcall.png), 폰트, 파비콘 |
+| `assets/` | 로고(kita.png, cccallcall.png), 폰트, 파비콘, 분야별 SVG 썸네일(thumbnails/) |
 | `vercel.json` | CSV 한글 인코딩, 캐시 설정 |
 
 ## 배포 방법 A: GitHub 저장소로 배포 (권장)

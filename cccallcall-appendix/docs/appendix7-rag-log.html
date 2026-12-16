@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>@font-face{font-family:"Noto Sans KR";src:url(../assets/noto-sans-kr.ttf) format("truetype");font-style:normal;font-weight:100 900;font-display:swap}:root{color-scheme:light}body{margin:0;padding:0;font:14px "Noto Sans KR",sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -6,21 +6,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RAG 고도화 작업 로그</title>
 <meta name="claude:search" content="AICC 상담봇의 매뉴얼 검색·답변(RAG) 모듈을 개선해 온 작업 일지. 왼쪽 목차에서 날짜와 작업을 골라 바로 이동하고, 작업마다 무엇을·왜·결과·상태·커밋을 같은 순서로 보여 주고, 페이지를 개요·날짜별 작업·정리·발표 준비·산출 문서로 나눠 하루씩 넘겨 볼 수 있고, 발표 전 알아야 할 숫자·메시지·예상 질문을 따로 모았다. 전체를 펼친 인쇄용 파일도 받을 수 있다. 점수 표, 막대그래프, 남은 한계와 발표 문장이 함께 있는 연구 노트 형식의 페이지.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* VOICE: 차분한 연구 노트. 결론 먼저, 쉬운 말.
    IDEA: 날짜별로 칸이 나뉜 실험 노트 + 옆에 꽂힌 색인표(목차).
    PICTURE: 맨 위 "지금 상태" 판과 진행 단계 막대.
-   COLOUR and TYPE: 기존 로그 팔레트 그대로(남색 강조, 초록=완료, 주황=대기, 빨강=불채택), IBM Plex Sans KR.
+   COLOUR and TYPE: 기존 로그 팔레트 그대로(남색 강조, 초록=완료, 주황=대기, 빨강=불채택), Noto Sans KR.
    LAYOUT: 왼쪽 고정 목차(일자 → 작업, 접고 펼치기) + 오른쪽 일자 구역 안 작업 카드. 900px 아래는 목차가 위로 접힘. */
 :root{color-scheme:light;
   --bg:#f6f7f9;--surface:#fff;--fg:#1b2430;--muted:#5b6676;--line:#dde2e9;
   --accent:#1f5fae;--accent-soft:#e6eef9;--good:#1d7a4c;--good-soft:#e3f3ea;
   --warn:#a8640c;--warn-soft:#fbf0dc;--bad:#b23a3a;--bad-soft:#f8e4e4;--check:#6b4fb0;--check-soft:#eee8f8;
-  --font-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
-  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Consolas,monospace}
+  --font-body:"Noto Sans KR",sans-serif;
+  --font-mono:"Noto Sans KR",sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
   --bg:#12161c;--surface:#1a2029;--fg:#e4e8ee;--muted:#9aa5b4;--line:#2c3440;--accent:#7fb0ef;--accent-soft:#1c2a3d;
   --good:#6cc99a;--good-soft:#17302a;--warn:#e3ae5c;--warn-soft:#33281a;--bad:#ec8c8c;--bad-soft:#3a2124;--check:#b9a2ec;--check-soft:#2a2340}}

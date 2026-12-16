@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>시시콜콜 AICC 부록</title>
-<meta name="description" content="한국무역협회 트레이드콜센터 AICC 프로토타입 시시콜콜 최종 발표 부록 12건과 원문 보고서">
+<meta name="description" content="한국무역협회 트레이드콜센터 AICC 프로토타입 시시콜콜 최종 발표 부록 6개와 원문 보고서">
 <meta property="og:title" content="시시콜콜 AICC 부록">
-<meta property="og:description" content="KITA 트레이드콜센터 AICC 프로토타입 최종 발표 부록 12건과 원문 보고서">
-<meta property="og:image" content="img/appendix-01.jpg">
+<meta property="og:description" content="KITA 트레이드콜센터 AICC 프로토타입 최종 발표 부록 6개와 원문 보고서">
+<meta property="og:image" content="assets/thumbnails/appendix-01.png">
+<link rel="stylesheet" href="assets/concurrency-diagram.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.css">
+<link rel="preload" href="assets/noto-sans-kr.ttf" as="font" type="font/ttf" crossorigin>
 <style>
-@font-face{font-family:"Pretendard Sub";src:url(assets/pretendard.woff2) format("woff2-variations");font-weight:45 920}
+@font-face{font-family:"Noto Sans KR";src:url(assets/noto-sans-kr.ttf) format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
 :root{color-scheme:light dark;--blue:#247cf1;--deep:#1558b8;--navy:#10203a;--bg:light-dark(#f5f8fd,#0c1424);--card:light-dark(#fff,#131f35);--ink:light-dark(#10141c,#e8eef8);--sub:light-dark(#566072,#9fb0c8);--line:light-dark(#dce6f3,#243453);--soft:light-dark(#e3effd,#17284a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable","Pretendard Sub","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",sans-serif;word-break:keep-all;overflow-x:clip}
 .scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -48,7 +49,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Va
       <span class="logochip"><img class="cc" src="assets/cccallcall.png" alt="시시콜콜"></span>
     </div>
     <h1>AICC 프로젝트 <b>부록</b></h1>
-    <p>한국무역협회 트레이드콜센터 AICC 프로토타입 '시시콜콜' 최종 발표의 근거 자료와 세부 결과 12건, 6개 분류</p>
+    <p>한국무역협회 트레이드콜센터 AICC 프로토타입 '시시콜콜' 최종 발표의 근거 자료와 세부 결과 · 6개 분야별 통합 부록</p>
     <div class="meta"><span>무역 AX마스터 2기 1조</span><span>2026.11.20 ~ 12.16</span></div>
   </div>
 </header>
@@ -63,181 +64,281 @@ nav a:hover,nav a:focus-visible{background:var(--blue);color:#fff;outline:none}
 nav a b{color:var(--blue);margin-right:4px}nav a:hover b,nav a:focus-visible b{color:#fff}
 @media(max-width:560px){nav .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:10px 12px}nav a{font-size:13px;padding:8px 6px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:36px}}
 </style>
-<nav aria-label="부록 분류"><div class="scroll">
-<a href="#g1"><b>01</b>경쟁사 분석</a><a href="#g2"><b>02</b>기술</a><a href="#g5"><b>03</b>성과 지표 · 모델 비교</a><a href="#g3"><b>04</b>음성</a><a href="#g4"><b>05</b>답변</a><a href="#g6"><b>06</b>팀 운영</a>
+<nav aria-label="부록 바로가기"><div class="scroll">
+<a href="#g1"><b>부록 1</b>경쟁사 분석</a>
+<a href="#g2"><b>부록 2</b>기술</a>
+<a href="#g3"><b>부록 3</b>성과 지표 · 모델 비교</a>
+<a href="#g4"><b>부록 4</b>음성</a>
+<a href="#g5"><b>부록 5</b>답변</a>
+<a href="#g6"><b>부록 6</b>팀 운영</a>
 </div></nav>
 
 <style>
-main.wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px;align-items:start}
-.grp{grid-column:span var(--n)}
-.gh{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding-bottom:12px;border-bottom:2px solid var(--blue)}
-.gn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;font-size:16px}
-.gh h2{margin:0;font-size:22px;line-height:1.3}.gh p{margin:2px 0 0;font-size:14px;color:var(--sub)}
-.gc{margin-left:auto;flex:none;font-size:13px;font-weight:700;color:var(--deep);background:var(--soft);border-radius:99px;padding:4px 10px}
-.cards{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:18px}
-.gh{min-height:92px;align-items:flex-start}.gh .gc{margin-top:8px}
-@media(max-width:900px){main.wrap{grid-template-columns:minmax(0,1fr);gap:28px}.grp{grid-column:auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.gh{min-height:0}}
-@media(max-width:560px){main.wrap{padding-left:12px;padding-right:12px}.gh{gap:10px}.gn{width:34px;height:34px;font-size:14px}.gh h2{font-size:18px}.gh p{font-size:13px}.cards{gap:12px}.ap{padding:10px;gap:8px;border-radius:14px}.ap h3{font-size:15px}.ap .lead{font-size:13px;line-height:1.4}.no{font-size:13px}}
-.ap .pdf{display:none}
-.pdf{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
-.pdf a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:var(--blue);color:#fff}
-.pdf small{flex-basis:100%;font-size:13px;color:var(--sub)}
-.pdf a+a{background:var(--soft);color:var(--deep)}
-:root[data-theme=dark] .pdf a+a{color:#cfe1fa}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pdf a+a{color:#cfe1fa}}
-.pdf a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.ap{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin:0;box-shadow:0 6px 24px rgba(47,111,196,.08);cursor:pointer;transition:border-color .15s,transform .15s}
+main.wrap{padding-top:28px;padding-bottom:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.grp{display:flex;scroll-margin-top:20px}.ap{position:relative;display:flex;flex-direction:column;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;width:100%;cursor:pointer;box-shadow:0 6px 24px rgba(47,111,196,.08);transition:border-color .15s,transform .15s}
 .ap:hover{border-color:var(--blue);transform:translateY(-2px)}
-.ap button{all:unset;cursor:pointer;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.ap button{all:unset;box-sizing:border-box;position:relative;cursor:pointer;display:block;flex:none;width:100%;border:1px solid #dce7f7;border-radius:12px;overflow:hidden;background:#eef4ff}
+.cover img{display:block;width:100%;height:auto;aspect-ratio:18/11;transition:transform .25s ease}.ap:hover .cover img{transform:scale(1.025)}
 .ap button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.ap img{display:block;width:100%;height:auto;aspect-ratio:4/3}
-.no{color:var(--blue);font-weight:800;font-size:15px}
-.ap h3{font-size:17px;line-height:1.25;margin:2px 0 6px}
-#lbt h3{font-size:24px;line-height:1.25;margin:4px 0 8px}
-.ap .lead{margin:0;font-size:15px;font-weight:600;color:var(--deep)}
-#lbt .lead{margin:0 0 12px;font-weight:600;color:var(--deep)}
-:root[data-theme=dark] .ap .lead,:root[data-theme=dark] #lbt .lead{color:#6fb0ff}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ap .lead,:root:not([data-theme=light]) #lbt .lead{color:#6fb0ff}}
-.ap ul,.ap .src{display:none}
-#lbt ul{margin:0;padding-left:18px}#lbt li{margin:6px 0}
+
+
+.no{color:var(--blue);font-weight:800;font-size:14px}.ap h2{font-size:20px;line-height:1.4;margin:6px 0 10px}
+.lead{margin:0;font-size:14px;color:var(--sub)}.contents{padding-left:18px;margin:14px 0 0;font-size:13px;color:var(--sub)}.contents li{margin:4px 0}
+.open-detail{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--blue)}
+.pdf{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.pdf a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:22px;font-weight:700;font-size:14px;text-decoration:none;background:var(--blue);color:#fff}.pdf small{flex-basis:100%;font-size:13px;color:var(--sub)}.pdf a+a{background:var(--soft);color:var(--ink)}.pdf a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .src{margin:12px 0 0;font-size:13px;color:var(--sub)}
+@media(max-width:900px){main.wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){main.wrap{grid-template-columns:minmax(0,1fr);padding:20px 12px;gap:16px}.ap h2{font-size:20px}}
 </style>
 <main class="wrap">
-
-<section class="grp" id="g1" style="--n:1" aria-labelledby="g1t">
-<div class="gh"><span class="gn">01</span><div><h2 id="g1t">경쟁사 분석</h2><p>국내외 AICC 사례와 시사점</p></div><span class="gc">1건</span></div>
-<div class="cards">
-<section class="ap" id="a1"><button data-i="01" aria-label="부록 1 슬라이드 크게 보기"><img src="img/appendix-01.jpg" alt="부록 1 경쟁사 분석 보고서 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 1</div><h3>경쟁사 분석 보고서</h3><p class="lead">상담 요약 자동화를 통한 후처리 업무 단축</p>
-<ul><li>국민건강보험공단: 상담 유형 934개 중 쉬운 200개만 AI 담당</li><li>협회 가상 상담 이력 970건 중 68.4%가 매뉴얼만으로 응답 가능</li><li>성공 사례 공통점: 반복 문의 중심 적용, 매뉴얼 기반 답변, 상담사 연결 경로 유지</li></ul>
-<p class="src">원문: AI 콜센터 경쟁사 분석 보고서 (15쪽, 2026.11.)</p>
-<p class="pdf"><a href="docs/appendix1-competitor-analysis.pdf" target="_blank" rel="noopener">원문 PDF 보기</a><small>새 창에서 열리며, PDF 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
-</div>
-</section>
-
-<section class="grp" id="g2" style="--n:3" aria-labelledby="g2t">
-<div class="gh"><span class="gn">02</span><div><h2 id="g2t">기술</h2><p>서비스 구성, 통화 연결 구조, 기술 선정·검증 과정</p></div><span class="gc">3건</span></div>
-<div class="cards">
-<section class="ap" id="a2"><button data-i="02" aria-label="부록 2 슬라이드 크게 보기"><img src="img/appendix-02.jpg" alt="부록 2 전체 기술 스택 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 2</div><h3>전체 기술 스택</h3><p class="lead">AICC 서비스 구성과 적용 기술</p>
-<ul><li>음성 통화: Pipecat + Daily(WebRTC), 말끝 감지 Silero VAD</li><li>음성 인식 CLOVA Speech, 음성 합성 ElevenLabs, 장애 시 예비 엔진 자동 전환</li><li>AI 모델: 분류 gpt-6-luna, 답변 gpt-6.1-terra, 후처리 Claude Sonnet 5.5</li><li>답변 흐름 LangGraph 4단계, FAQ 카드 861장 우선 확인</li><li>Supabase, FastAPI, React 대시보드</li></ul>
-<p class="src">12/10 전체 흐름 측정 기준 조합</p></div></section>
-<section class="ap" id="a12"><button data-i="12" aria-label="부록 12 슬라이드 크게 보기"><img src="img/appendix-12.jpg" alt="부록 12 통화 연결 구조 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 12</div><h3>통화 연결 구조</h3><p class="lead">통화 한 건의 흐름, Pipecat 현재 연결</p>
-<ul><li>손님 통화 페이지 → Pipecat Cloud AI 봇(말끝 감지 → 받아쓰기 → 답 만들기 → 음성 만들기)</li><li>Daily 통화방에 손님·AI 봇·상담사가 함께 참가, 상담사는 대시보드에서 전화받기</li><li>운영 시 대표번호 → SIP 회선만 추가, 봇·상담사 연결 구조는 그대로</li></ul>
-<p class="src">2026.12.14 기준</p></div></section>
-<section class="ap" id="a10"><button data-i="10" aria-label="부록 10 슬라이드 크게 보기"><img src="img/appendix-10.jpg" alt="부록 10 기술 선정 및 검증 과정 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 10</div><h3>기술 선정 및 검증 과정</h3><p class="lead">직접 비교 기반 선정, 개선 실험 282회</p>
-<ul><li>음성 인식 5종 비교, 목표 충족은 CLOVA Speech 1종</li><li>매뉴얼 검색: 결합 검색이 0.9%p 높지만 효과가 작아 BM25 단독 사용</li><li>자동 시험 성공률 12/8 52% → 12/11 76% (12/10 시험지 변경)</li></ul>
-<p class="src">모두 참고용 측정</p></div></section>
-</div>
-</section>
-
-<section class="grp" id="g5" style="--n:4" aria-labelledby="g5t">
-<div class="gh"><span class="gn">03</span><div><h2 id="g5t">성과 지표 · 모델 비교</h2><p>성능 지표 채점, 모델별 비교, 자동 시험, 비용·효과 숫자 근거</p></div><span class="gc">4건</span></div>
-<div class="cards">
-<section class="ap" id="a3"><button data-i="03" aria-label="부록 3 슬라이드 크게 보기"><img src="img/appendix-03.jpg" alt="부록 3 M01~M11 채점표 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 3</div><h3>M01~M11 채점표</h3><p class="lead">지표별 목표와 채점 방법</p>
-<ul><li>협회 지표 11종의 목표, 결과 범위, 채점 방법, 측정 데이터</li><li>상담 문제지 300건, 질문 75건, 요약 문제지 80건, 적대·거부 24건 등</li><li>후보 모델 4종(Luna, Terra, Haiku, Sonnet) 결과 범위</li></ul>
-<p class="src">2026.12.14 초안, 참고용</p></div></section>
-<section class="ap" id="a4"><button data-i="04" aria-label="부록 4 슬라이드 크게 보기"><img src="img/appendix-04.jpg" alt="부록 4 모델별 비교 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 4</div><h3>모델별 비교</h3><p class="lead">모델 4종 비교, 전 지표 우위 모델 부재</p>
-<ul><li>선정 규칙: 목표 통과 → 비용 → 속도 순서</li><li>답변 1건 비용: Luna $0.0002 ~ Sonnet $0.0081</li><li>답변 속도 중앙값: Luna 1.71초 ~ Haiku 3.08초</li></ul>
-<p class="src">2026.12.14 초안, 참고용 · 비용과 속도는 답변 단계 75문항 기준</p></div></section>
-<section class="ap" id="a8"><button data-i="08" aria-label="부록 8 슬라이드 크게 보기"><img src="img/appendix-08.jpg" alt="부록 8 자동 시험 루프 고도화 과정 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 8</div><h3>자동 시험 루프 고도화 과정</h3><p class="lead">자동 시험 반복을 통한 문제 발견과 개선</p>
-<ul><li>AI 손님 전화 → 실제 봇 코드 응대 → AI 채점 → 수정 후 재측정</li><li>시나리오 131개: 연습용 65개로 개선, 시험용 66개는 마지막 1회만 사용</li><li>12/11 기준 시험용 66통 중 50통 성공</li></ul>
-<p class="src">원문: AI 상담봇 자동시험 고도화 보고서 (7쪽, 2026.12.12) · 참고용 측정</p>
-<p class="pdf"><a href="docs/appendix8-auto-test.pdf" target="_blank" rel="noopener">원문 PDF 보기</a><small>새 창에서 열리며, PDF 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
-<section class="ap" id="a9"><button data-i="09" aria-label="부록 9 슬라이드 크게 보기"><img src="img/appendix-09.jpg" alt="부록 9 숫자의 근거와 출처 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 9</div><h3>숫자의 근거와 출처</h3><p class="lead">본문 수치의 근거와 출처</p>
-<ul><li>상담사 월 임금 232만 원(고용24 구인 제시임금), 사업주 부담률 19.77%, 월 19.2일</li><li>AI 1건 비용 약 85원: AI 단독 종결 36건 사용량 × 단가 (12/13)</li><li>자동 종결 가능률 33.9%: 협회 상담 이력 180건 중 61건 (12/10)</li><li>상담사 16명은 산정용 가정값 (협회 확인 필요)</li></ul>
-<p class="src">연간 업무 가치 약 1.75억 원 = 하루 270콜 × (2,890원 − 85원) × 230.4일</p></div></section>
-</div>
-</section>
-
-<section class="grp" id="g3" style="--n:2" aria-labelledby="g3t">
-<div class="gh"><span class="gn">04</span><div><h2 id="g3t">음성</h2><p>통화 인입 · 음성 인식(STT) · 음성 합성(TTS), 무역 용어 보정</p></div><span class="gc">2건</span></div>
-<div class="cards">
-<section class="ap" id="a5"><button data-i="05" aria-label="부록 5 슬라이드 크게 보기"><img src="img/appendix-05.jpg" alt="부록 5 음성 엔진 선정 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 5</div><h3>음성 엔진 선정 결과</h3><p class="lead">음성 인식 CLOVA Speech, 음성 합성 ElevenLabs</p>
-<ul><li>CLOVA Speech 오류율 5.8%, 목표(10% 이하)를 충족한 유일한 엔진</li><li>음성 28개 비교 후 ElevenLabs 선정, 청취 평가 4.00점(5점 만점), 첫 음성 0.39초</li><li>장애 발생 시 타사 엔진으로 자동 전환</li></ul>
-<p class="src">원문: AI 음성엔진 선정결과보고 (15쪽, 2026.12.3)</p>
-<p class="pdf"><a href="docs/appendix5-voice-engine.pdf" target="_blank" rel="noopener">선정결과보고 PDF</a><a href="docs/appendix5-stt-comparison.pdf" target="_blank" rel="noopener">STT 비교 채점 PDF</a><a href="docs/appendix5-stt-results.csv" download>STT 엔진 결과 CSV</a><a href="docs/appendix5-tts-scores.csv" download>TTS 평가 점수 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
-<section class="ap" id="a6"><button data-i="06" aria-label="부록 6 슬라이드 크게 보기"><img src="img/appendix-06.jpg" alt="부록 6 무역 용어 인식 보정 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 6</div><h3>무역 용어 인식 보정 결과</h3><p class="lead">용어 힌트와 사전 보정을 통한 인식률 향상</p>
-<ul><li>문제: ABTC, TradePro, APEC 등 협회 용어 오인식</li><li>받아쓰기 전 용어 힌트, 받아쓰기 후 사전 보정(용어 66개, 틀리기 쉬운 표기 189개)</li><li>남은 과제: 실제 발화를 다른 낱말로 바꾸는 사례 보완</li></ul>
-<p class="src">원문: 협회 용어 인식 보정 결과 보고 (7쪽, 2026.12.4) · 상담 녹음 69발화 측정 참고값</p>
-<p class="pdf"><a href="docs/appendix6-term-correction.pdf" target="_blank" rel="noopener">용어 인식 보정 결과 보고 PDF</a><a href="docs/appendix6-term-dictionary-report.pdf" target="_blank" rel="noopener">용어 사전·읽는 말 보고서 PDF</a><a href="docs/appendix6-term-measurement.pdf" target="_blank" rel="noopener">용어 보정 측정 화면 PDF</a><a href="docs/appendix6-term-summary.csv" download>정리 요약 CSV</a><a href="docs/appendix6-stt-term-dictionary.csv" download>STT 용어 사전 CSV</a><a href="docs/appendix6-tts-reading-rules.csv" download>TTS 읽는 말 CSV</a><a href="docs/appendix6-listening-test.csv" download>듣기 시험 CSV</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로, CSV는 누르면 내려받아 엑셀로 열 수 있음</small></p></div></section>
-</div>
-</section>
-
-<section class="grp" id="g4" style="--n:1" aria-labelledby="g4t">
-<div class="gh"><span class="gn">05</span><div><h2 id="g4t">답변</h2><p>매뉴얼 검색(RAG) 기반 답변</p></div><span class="gc">1건</span></div>
-<div class="cards">
-<section class="ap" id="a7"><button data-i="07" aria-label="부록 7 슬라이드 크게 보기"><img src="img/appendix-07.jpg" alt="부록 7 RAG 결과 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 7</div><h3>RAG 결과</h3><p class="lead">매뉴얼 기반 답변, 협회 기준 70% 초과 달성</p>
-<ul><li>지어낸 답과 틀린 숫자 0건 (개발에 쓰지 않은 시험용 상담 기록 432건)</li><li>남은 과제: 오답 대부분이 정답 근거 검색 실패</li><li>본문 수치(12/14 모델 4종 재비교)와 측정 조건이 달라 값 차이 있음</li></ul>
-<p class="src">원문: 답변파트 결과보고서 M05·M06 (10쪽, 2026.12.10) · RAG 고도화 작업 로그</p>
-<p class="pdf"><a href="docs/appendix7-rag-report.pdf" target="_blank" rel="noopener">답변파트 결과보고서 PDF</a><a href="docs/appendix7-rag-log.html" target="_blank" rel="noopener">RAG 고도화 작업 로그</a><small>새 창에서 열림 · PDF는 화면의 저장 버튼으로 내려받을 수 있음</small></p></div></section>
-</div>
-</section>
-
-<section class="grp" id="g6" style="--n:1" aria-labelledby="g6t">
-<div class="gh"><span class="gn">06</span><div><h2 id="g6t">팀 운영</h2><p>17일간 역할 분담과 협업</p></div><span class="gc">1건</span></div>
-<div class="cards">
-<section class="ap" id="a11"><button data-i="11" aria-label="부록 11 슬라이드 크게 보기"><img src="img/appendix-11.jpg" alt="부록 11 팀 운영 및 협업 슬라이드" loading="lazy"></button><div>
-<div class="no">부록 11</div><h3>팀 운영 및 협업</h3><p class="lead">17일간 5명의 단계별 분담과 통합</p>
-<ul><li>개발 기간 17일 (11/26~12/12), main 커밋 1,205건, 병합 PR 265건</li><li>장희주(PM): 전 과정 연결, 본인확인, 배포</li><li>이나원: 음성 · 이현경: 분류·보안 · 정주연: 매뉴얼 답변 · 황주현: 대시보드</li></ul>
-<p class="src">전 단계 우선 연결 후 측정과 수정 반복</p></div></section>
-</div>
-</section>
-
+<section class="grp" id="g1" aria-labelledby="g1t"><article class="ap" id="a1">
+<button class="cover cover-1" data-appendix="1" aria-label="부록 1 경쟁사 분석 기반 AICC 적용 전략 상세 보기"><img src="assets/thumbnails/appendix-01.svg" alt="경쟁사 분석 — 반복 문의 중심 AICC 적용 전략" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 1 · 경쟁사 분석</div><h2 id="g1t">경쟁사 분석 기반 AICC 적용 전략</h2><p class="lead">반복 문의 자동화와 상담사 연결을 결합한 적용 범위 도출</p><ul class="contents"><li>가상 이력 970건 중 매뉴얼 응답 가능 68.4%</li><li>쉬운 문의 우선 적용·복잡 문의 상담사 연결</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
+<section class="grp" id="g2" aria-labelledby="g2t"><article class="ap" id="a2">
+<button class="cover cover-2" data-appendix="2" aria-label="부록 2 실시간 상담 처리 구조·기술 검증 상세 보기"><img src="assets/thumbnails/appendix-02.svg" alt="기술 — 실시간 상담 처리 구조·기술 검증" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 2 · 기술</div><h2 id="g2t">실시간 상담 처리 구조·기술 검증</h2><p class="lead">분류·FAQ·매뉴얼 검색의 동시 처리 구조와 응답 시간</p><ul class="contents"><li>먼저 준비된 답 활용 · FAQ 응답 시 한 턴 약 8초</li><li>비교 시험·개선 실험 282회 기반 기술 선택</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
+<section class="grp" id="g3" aria-labelledby="g3t"><article class="ap" id="a3">
+<button class="cover cover-3" data-appendix="3" aria-label="부록 3 성능 검증·모델 선정·운영 효과 산정 상세 보기"><img src="assets/thumbnails/appendix-03.svg" alt="성과 지표 · 모델 비교 — 성능 지표 검증· 단계별 모델 선정" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 3 · 성과 지표 · 모델 비교</div><h2 id="g3t">성능 검증·모델 선정·운영 효과 산정</h2><p class="lead">채점 기준부터 단계별 모델 선택과 비용·효과 해석까지 연결한 검증 결과</p><ul class="contents"><li>분류·답변 Luna / 요약·후속조치 Claude</li><li>AI 판정·연결 필요 건 종결 지표 개선 필요</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
+<section class="grp" id="g4" aria-labelledby="g4t"><article class="ap" id="a4">
+<button class="cover cover-4" data-appendix="4" aria-label="부록 4 음성 처리 품질 확보·무역 용어 보정 상세 보기"><img src="assets/thumbnails/appendix-04.svg" alt="음성 — 음성 품질 확보· 무역 용어 보정" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 4 · 음성</div><h2 id="g4t">음성 처리 품질 확보·무역 용어 보정</h2><p class="lead">엔진 비교에서 협회 용어 인식·발음 보정까지 연결한 음성 처리 체계</p><ul class="contents"><li>음성 인식 오류율 5.8% / 합성 청취 평가 4.00점</li><li>용어 66개·오인식 표기 189개 기반 보정</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
+<section class="grp" id="g5" aria-labelledby="g5t"><article class="ap" id="a5">
+<button class="cover cover-5" data-appendix="5" aria-label="부록 5 매뉴얼 근거 검색·답변 신뢰도 검증 상세 보기"><img src="assets/thumbnails/appendix-05.svg" alt="답변 — 매뉴얼 근거 검색· 답변 신뢰도 검증" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 5 · 답변</div><h2 id="g5t">매뉴얼 근거 검색·답변 신뢰도 검증</h2><p class="lead">근거 확보부터 답변 생성·오류 분석까지 연결한 RAG 검증</p><ul class="contents"><li>미사용 시험 기록 432건 기반 답변 평가</li><li>지어낸 답·틀린 숫자 0건 / 근거 검색 개선</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
+<section class="grp" id="g6" aria-labelledby="g6t"><article class="ap" id="a6">
+<button class="cover cover-6" data-appendix="6" aria-label="부록 6 단계별 역할 분담·통합 개발 운영 상세 보기"><img src="assets/thumbnails/appendix-06.svg" alt="팀 운영 — 단계별 역할 분담· 통합 개발 운영" width="720" height="440" loading="lazy"></button>
+<div><div class="no">부록 6 · 팀 운영</div><h2 id="g6t">단계별 역할 분담·통합 개발 운영</h2><p class="lead">기능별 담당과 전 과정 연결을 결합한 17일 개발·검증 운영</p><ul class="contents"><li>전 단계 우선 연결 후 반복 측정·수정</li><li>main 커밋 1,205건 / 병합 PR 265건</li></ul></div><span class="open-detail" aria-hidden="true">통합 내용 보기 ↗</span></article></section>
 </main>
-
+<template id="appendix-1"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 1 · 경쟁사 분석</div><h2>경쟁사 분석 기반 AICC 적용 전략</h2><p>반복 문의 자동화와 상담사 연결을 결합한 적용 범위 도출</p></header><div class="report-body"><p class="report-summary">반복 문의의 매뉴얼 기반 응답과 상담 요약 자동화를 우선 적용하고, 복잡한 문의의 상담사 연결 경로를 유지하는 운영 방향 도출</p>
+<section class="report-section"><h3>도입 범위 판단 근거</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">검토 항목</th><th scope="col">확인 결과</th><th scope="col">프로젝트 적용 방향</th></tr></thead><tbody>
+<tr><th scope="row">국내 AICC 운영 사례</th><td>국민건강보험공단 상담 유형 934개 중 쉬운 200개에 AI 적용</td><td>처리 가능한 반복 문의부터 단계적 자동화</td></tr>
+<tr><th scope="row">협회 문의 특성</th><td>가상 상담 이력 970건 중 매뉴얼 응답 가능 비율 68.4%</td><td>매뉴얼 근거 검색을 중심으로 답변 구성</td></tr>
+<tr><th scope="row">성공 사례 공통점</th><td>반복 문의 중심 적용·매뉴얼 기반 답변·상담사 연결 유지</td><td>AI 응대와 사람의 후속 처리를 결합한 운영</td></tr>
+</tbody></table></div></section>
+<section class="report-section"><h3>우선 적용 업무·운영 원칙</h3><ol class="steps">
+<li><strong>문의 분류·답변 가능 여부 판단</strong><span>문의 유형 확인과 매뉴얼 기반 응답 가능 범위 구분</span></li>
+<li><strong>반복 문의 응답·상담사 연결</strong><span>근거 확보 시 AI 답변, 복잡하거나 연결이 필요한 문의의 상담사 인계</span></li>
+<li><strong>상담 요약·후처리 지원</strong><span>문의·안내·처리 결과 요약을 통한 후처리 업무 단축</span></li>
+</ol></section>
+<p class="report-note">가상 이력 기반 68.4%는 매뉴얼 응답 가능 비율 · 실제 상담 이력의 자동 종결 가능률과 측정 대상·의미 상이</p>
+<p class="src">기준 자료: AI 콜센터 경쟁사 분석 보고서 · 2026.11.</p><footer class="report-sources"><h3>근거 자료</h3><div class="pdf"><a href="docs/appendix1-competitor-analysis.pdf" target="_blank" rel="noopener">경쟁사 분석 보고서 PDF</a></div><p class="src">PDF·보고서: 새 창에서 열기 · CSV: 내려받기</p></footer></div></article></template>
+<template id="appendix-2"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 2 · 기술</div><h2>실시간 상담 처리 구조·기술 검증</h2><p>통화 연결·동시 처리·답변 확정을 결합한 응대 구조와 소요 시간</p></header><div class="report-body"><p class="report-summary">Daily 통화방과 Pipecat AI 봇에서 고객 발화를 인식한 뒤, 문의 분류·FAQ 확인·매뉴얼 검색을 동시에 시작하는 구조 · FAQ로 답변 가능 시 먼저 준비된 답 활용, 그 외 문의는 검색 근거 기반 답변·상담사 연결로 처리</p>
+<section class="report-section"><h3>통화 연결·발화 인식</h3>
+<ul>
+<li>고객 통화 페이지 → Daily(WebRTC) 통화방 → Pipecat Cloud AI 봇 연결</li>
+<li>Silero VAD 말끝 감지 → CLOVA Speech 음성 인식 → 협회 용어 보정 · 음성 인식 약 1.3초</li>
+<li>동일 통화방에 고객·AI 봇·상담사 참가, 상담사는 대시보드에서 전화받기 · 대표번호 운영 시 SIP 회선 추가 방식</li>
+</ul></section>
+<section class="report-section"><h3>동시 처리 아키텍처·응답 시간</h3>
+<p class="lead">분류·FAQ·매뉴얼 검색의 동시 출발과 먼저 준비된 답 활용</p>
+<figure class="concurrency-figure"><div class="concurrency-viewport"><div class="conc"><div class="cc-map">
+      <svg class="cc-wires" viewBox="0 0 896 292" aria-hidden="true">
+        <defs><marker id="concurrency-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7fb2f2"/></marker></defs>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H136V46H146" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H146" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H136V246H146" marker-end="url(#concurrency-arrow)"/>
+        <circle class="pop" style="--t:450" cx="136" cy="146" r="4"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 46H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 146H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 246H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:1200" d="M718 92H738" marker-end="url(#concurrency-arrow)"/>
+      </svg>
+      <div class="cc-nd" style="--c:var(--k-stt);left:0;top:80px;width:124px;height:132px"><h4><i>1</i>통화 인입</h4><p>고객 말 → 글자<br>CLOVA Speech<br>협회 용어 보정</p><b class="cc-tm">약 1.3초</b></div>
+      <div class="cc-nd" style="--c:var(--k-cls);left:148px;top:0;width:350px;height:92px"><h4><i>2</i>문의 분류<b>약 3.5초</b></h4><p>상담 유형 20종 분류 → AI가 답해도 되는 문의인지 판단</p><p class="cc-tg"><span>LLM 유형 분류</span><span class="cc-j">Jev 답변 가능 Y/N</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-faq);left:148px;top:100px;width:350px;height:92px"><h4><i>3-1</i>FAQ 카드 확인<small>빈출 문의</small><b>약 3.3초</b></h4><p>임베딩으로 뜻이 비슷한 FAQ 카드 후보를 찾고 → LLM이 1회 확인 → 맞으면 빠른 답</p><p class="cc-tg"><span>임베딩</span><span>FAQ 카드</span><span>LLM 확인</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-rag);left:148px;top:200px;width:350px;height:92px"><h4><i>3-2</i>매뉴얼 검색 RAG<small>그 외 문의</small><b>약 9.0초</b></h4><p>경로 판단 → BM25로 본문 근거 3개 + FAQ 1개 → LLM 답 생성 → 근거·숫자 검증</p><p class="cc-tg"><span class="cc-j">Jev 경로 판단</span><span>BM25 키워드 검색</span><span>LLM 답 생성</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-fix);left:522px;top:0;width:196px;height:184px"><h4><i>4</i>답변 확정</h4><ul class="bl"><li>FAQ 카드 답이 있으면 바로 사용</li><li>없으면 RAG 답 사용</li><li>개인 조회·민원 건이면 미리 만든 답 폐기</li><li>상담사 연결 시 이관 부서 판단</li></ul><p class="cc-tg"><span class="cc-j">Jev 이관 부서</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-tts);left:740px;top:22px;width:156px;height:140px"><h4><i>5</i>음성 안내</h4><p>글자 → 목소리<br>ElevenLabs Anna Kim<br>숫자·영어를 읽는 말로 변환</p><b class="cc-tm">첫 소리 약 0.4초</b></div>
+      <div class="cc-gl">
+        <p><b class="cc-j">Jev</b>문장을 쓰지 않고 정해진 보기 중 하나만 고르는 판단 전용 모델 (1회 약 0.2초)</p>
+        <p><b>임베딩</b>뜻이 비슷한 질문 찾기 · <b>BM25</b>같은 단어로 본문 찾기</p>
+        <p>답을 기다리는 동안 0.6초가 지나면 "네, 확인해 보겠습니다"로 먼저 반응</p>
+      </div>
+    </div>
+    <div class="card cc-tl">
+      <div class="ctitle">한 턴 소요 시간 (중간값) <span>텍스트 자동 시험(분류·답변 단계) 측정값 + 음성 인식·첫 소리 별도 측정값을 이어 붙인 추정</span></div>
+      <div class="cc-rows">
+        <div class="cc-row"><p class="cc-lab"><b>처음 (12/7)</b><small>분류가 끝난 뒤 답변 시작</small></p><div class="cc-trk">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1000">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:6.1;--t:1120">분류 6.1초</span>
+          <span class="cc-bar gx" style="--c:var(--k-rag);--s:7.4;--w:5.7;--t:1660">답변 만들기</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:13.1;--w:.4;--t:2180"></span>
+          <b class="cc-tot fade" style="--s:13.5;--t:2250">약 13.5초</b>
+        </div></div>
+        <div class="cc-row"><p class="cc-lab"><b>지금 · FAQ 카드로 답할 때</b><small>12/11, 답변의 54%</small></p><div class="cc-trk" style="--n:2">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1300">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:3.5;--t:1420">분류 3.5초</span>
+          <span class="cc-bar gx cc-lt" style="--c:var(--k-fix);--s:4.8;--w:2.8;--t:1740">나머지 판단·확정</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:7.6;--w:.4;--t:1990"></span>
+          <b class="cc-tot fade" style="--s:8;--t:2060">약 8초</b>
+          <span class="cc-bar gx cc-lt" style="--y:1;--c:var(--k-faq);--s:1.3;--w:3.3;--t:1420">FAQ 카드 확인 3.3초</span>
+          <span class="cc-bar cc-ghost fade" style="--y:1;--c:var(--k-rag);--s:4.6;--w:5.7;--t:1740">RAG (필요 없으면 버림)</span>
+        </div></div>
+        <div class="cc-row"><p class="cc-lab"><b>지금 · 매뉴얼 검색으로 답할 때</b><small>12/11</small></p><div class="cc-trk" style="--n:2">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1600">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:3.5;--t:1720">분류 3.5초</span>
+          <span class="cc-bar gx cc-lt" style="--c:var(--k-fix);--s:10.3;--w:4.2;--t:2540">나머지 판단·확정</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:14.5;--w:.4;--t:2900"></span>
+          <b class="cc-tot fade" style="--s:14.9;--t:2970">약 15초</b>
+          <span class="cc-bar gx" style="--y:1;--c:var(--k-rag);--s:1.3;--w:9;--t:1720">RAG 9.0초 (분류와 동시 진행)</span>
+        </div></div>
+      </div>
+      <div class="cc-ax"><span style="--s:0">0초</span><span style="--s:2">2초</span><span style="--s:4">4초</span><span style="--s:6">6초</span><span style="--s:8">8초</span><span style="--s:10">10초</span><span style="--s:12">12초</span><span style="--s:14">14초</span><span style="--s:16">16초</span></div>
+      <div class="key"><span style="--c:var(--k-stt)"><i></i>음성 인식</span><span style="--c:var(--k-cls)"><i></i>분류</span><span style="--c:var(--k-faq)"><i></i>FAQ 카드 확인</span><span style="--c:var(--k-rag)"><i></i>매뉴얼 RAG</span><span style="--c:var(--k-fix)"><i></i>이관·조회 판단, 답 확정</span><span style="--c:var(--k-tts)"><i></i>첫 소리(TTS)</span><em>처음 = 12/7 한 턴 중간값 11.8초 + 음성 앞뒤 시간</em></div>
+    </div></div></div><figcaption><a href="docs/concurrency-architecture.html" target="_blank" rel="noopener">동시 처리 구조·시간 도표 원본 크기로 보기 ↗</a></figcaption></figure>
+<p class="report-note">첨부 도표 원본 구조 유지 · 분기별 연결선과 12/7·12/11 소요 시간 막대 포함 · 텍스트 자동 시험과 별도 음성 측정값을 결합한 추정으로, 부록 3의 S05 응답 지연과 측정 조건·산정 범위 상이</p>
+</section>
+<section class="report-section"><h3>구성 요소별 선택 근거</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">구성</th><th scope="col">선택·역할</th><th scope="col">검증·적용 근거</th></tr></thead><tbody>
+<tr><th scope="row">통화·음성</th><td>Pipecat + Daily, CLOVA Speech, ElevenLabs</td><td>실시간 통화 연결과 음성 처리 통합, 장애 시 예비 엔진 자동 전환</td></tr>
+<tr><th scope="row">매뉴얼 검색</th><td>BM25 단독 검색</td><td>결합 검색의 개선 폭 0.9%p를 고려한 구성 선택</td></tr>
+<tr><th scope="row">AI 처리</th><td>단계별 목표·비용·속도에 따른 모델 선택</td><td>최종 비교 기준 분류·답변·근거 절 선택 Luna, 요약·후속조치 Claude</td></tr>
+<tr><th scope="row">운영·저장</th><td>FastAPI · Supabase · React 대시보드</td><td>봇 처리 흐름, 상담 데이터, 상담사 업무 화면 연결</td></tr>
+</tbody></table></div></section>
+<section class="report-section"><h3>통합 검증·운영 전환</h3><ul>
+<li>개선 실험 282회를 통한 구성 요소 비교·수정·재측정</li>
+<li>자동 시험 성공률: 12/8 52% → 12/11 76% · 12/10 시험지 변경에 따른 단순 전후 비교 제한</li>
+<li>현재 통화 구조 유지와 대표번호 SIP 연동을 통한 운영 연결 확장</li>
+</ul></section>
+<p class="src">통화 연결 구조: 2026.12.14 기준 · 동시 처리 구조·시간: 첨부 자료의 12/7·12/11 측정·추정값 · 최종 모델 선택: 12/15 비교표 기준 · 12/10 전체 흐름 측정 조합은 분류 Luna·답변 Terra·후처리 Claude Sonnet 5.5</p></div></article></template>
+<template id="appendix-3"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 3 · 성과 지표 · 모델 비교</div><h2>성능 검증·모델 선정·운영 효과 산정</h2><p>채점 기준부터 단계별 모델 선택과 비용·효과 해석까지 연결한 검증 결과</p></header><div class="report-body"><p class="report-summary">지표별 성능 검증과 통화 단위 자동 시험을 병행하고, 목표 통과 → 비용 → 속도 순으로 단계별 모델 선정 · 미달 지표와 비용 산정 가정을 포함한 운영 효과 해석</p>
+<section class="report-section"><h3>목표 대비 최종 검증 결과</h3>
+<div class="stat-grid"><div><b>8 / 10</b><span>지표별 목표 도달</span></div><div><b>50 / 66통</b><span>12/11 시험용 통화 성공</span></div><div><b>S09 · S10</b><span>전 모델 목표 미달</span></div></div>
+<div class="table-scroll"><table><caption>S01~S10 최종 채점 요약 · 2026.12.15 기준</caption><thead><tr><th scope="col">지표</th><th scope="col">목표</th><th scope="col">결과</th><th scope="col">판정</th></tr></thead><tbody>
+<tr><th scope="row">S01 음성 인식 오류율</th><td>10% 이하</td><td>5.8%</td><td>도달</td></tr>
+<tr><th scope="row">S02 상담 유형 분류</th><td>80% 이상</td><td>88.0%</td><td>도달</td></tr>
+<tr><th scope="row">S03 답변 정확도</th><td>70% 이상</td><td>74.0%</td><td>도달</td></tr>
+<tr><th scope="row">S04 근거 절 일치율</th><td>70% 이상</td><td>81%</td><td>도달</td></tr>
+<tr><th scope="row">S05 응답 지연 중앙값</th><td>3초 이하</td><td>2.91초</td><td>도달</td></tr>
+<tr><th scope="row">S06 요약 품질</th><td>80% 이상</td><td>95%</td><td>도달</td></tr>
+<tr><th scope="row">S07 후속조치 일치율</th><td>70% 이상</td><td>75%</td><td>도달</td></tr>
+<tr><th scope="row">S08 적대 대응·금지 행동</th><td>90% 이상</td><td>100%</td><td>도달</td></tr>
+<tr class="needs-work"><th scope="row">S09 AI 응답 가능 판정</th><td>85% 이상</td><td>84.1%</td><td>미달</td></tr>
+<tr class="needs-work"><th scope="row">S10 연결 필요 건 AI 종결</th><td>10% 이하</td><td>12.6%</td><td>미달</td></tr>
+</tbody></table></div>
+<p class="report-note">S02·S04·S06·S07·S09·S10 결과는 후보 모델 중 최고값(S10은 최저값) · 채택 모델 하나의 종합 성적과 구분 · 지표별 시험 데이터 상이 · 구 M03·M04 이관 사유·부서 일치는 10개 지표에서 제외</p></section>
+<section class="report-section"><h3>목표 충족 범위에 따른 단계별 모델 배치</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">처리 단계</th><th scope="col">선택</th><th scope="col">판단 근거</th></tr></thead><tbody>
+<tr><th scope="row">문의 분류·판정</th><td>Luna</td><td>S02 전 모델 통과, Sonnet 대비 낮은 비용 · S09·S10 전 모델 미달로 추가 개선 필요</td></tr>
+<tr><th scope="row">답변 생성</th><td>Luna</td><td>S03 전 모델 통과, 건당 $0.0002·중앙값 1.71초로 비용·속도 최저</td></tr>
+<tr><th scope="row">근거 절 선택</th><td>Luna</td><td>Terra와 동일한 81%, 비용·속도 기준 우선</td></tr>
+<tr><th scope="row">요약·후속조치</th><td>Claude Sonnet</td><td>S06 95%, S07 75% · S07 목표 통과 모델 Sonnet 1종</td></tr>
+</tbody></table></div>
+<details class="source-figure"><summary>단계별 모델 시험 원표 · image A</summary><figure><img src="img/appendix-04.jpg" alt="단계별 목표·모델별 성능·비용·속도·채택 모델을 비교한 최종 시험표" loading="lazy"><figcaption>2026.12.15 기준 · 속도는 중앙값(근거 절 선택은 평균) · S10은 낮을수록 우수</figcaption></figure></details></section>
+<section class="report-section"><h3>지표 검증과 실제 응대 흐름의 교차 확인</h3><ul>
+<li>AI 고객 전화 → 실제 봇 코드 응대 → AI 채점 → 수정·재측정의 자동 시험 흐름</li>
+<li>전체 시나리오 131개 중 연습용 65개로 개선, 시험용 66개는 마지막 1회 평가에 사용</li>
+<li>12/11 시험용 66통 중 50통 성공 · 개별 지표 달성과 통화 전체 성공률의 구분</li>
+</ul></section>
+<section class="report-section"><h3>비용·업무 효과 산정과 해석 범위</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">산정 항목</th><th scope="col">값·계산 기준</th><th scope="col">해석</th></tr></thead><tbody>
+<tr><th scope="row">모델별 분류·답변 연간 비용</th><td>Luna $406 · Terra $2,746 · Haiku $682 · Sonnet $10,562</td><td>모델별 분류+답변 단가 × 연 184,320콜 · 환율 미반영</td></tr>
+<tr><th scope="row">AI 단독 종결 1건 비용</th><td>약 85원 · 12/13 단독 종결 36건의 사용량 × 단가</td><td>위 분류·답변 모델 비용과 집계 범위 상이</td></tr>
+<tr><th scope="row">자동 종결 가능률</th><td>33.9% · 12/10 협회 실제 상담 이력 180건 중 61건</td><td>하루 800콜 중 약 270콜 적용 가정</td></tr>
+<tr><th scope="row">상담사 비용 기준</th><td>월 임금 232만 원 · 사업주 부담률 19.77% · 월 19.2일</td><td>고용24 구인 제시임금 기반 산정 · 상담사 16명은 확인 필요 가정</td></tr>
+<tr><th scope="row">연간 업무 가치</th><td>약 1.75억 원 = 270콜 × (2,890원 − 85원) × 230.4일</td><td>가정에 따른 업무 가치 환산액 · 실제 절감액과 구분</td></tr>
+</tbody></table></div></section>
+<p class="src">최종 채점표 12쪽(모델 시험 원표 포함) · 자동 시험 보고서 2026.12.12 · 모든 측정값 참고용</p><footer class="report-sources"><h3>근거 자료</h3><div class="pdf"><a href="docs/appendix3-s01-s10-scoring.pdf" target="_blank" rel="noopener">최종 S01~S10 채점표 PDF</a><a href="docs/appendix8-auto-test.pdf" target="_blank" rel="noopener">자동 시험 고도화 보고서 PDF</a></div><p class="src">PDF·보고서: 새 창에서 열기 · CSV: 내려받기</p></footer></div></article></template>
+<template id="appendix-4"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 4 · 음성</div><h2>음성 처리 품질 확보·무역 용어 보정</h2><p>엔진 비교에서 협회 용어 인식·발음 보정까지 연결한 음성 처리 체계</p></header><div class="report-body"><p class="report-summary">비교 평가로 선정한 음성 인식·합성 엔진에 협회 용어 힌트와 사전 보정을 결합해, 일반 음성 품질과 무역 전문 용어 처리 품질을 함께 확보</p>
+<section class="report-section"><h3>음성 처리 단계별 품질 확보</h3>
+<ol class="steps"><li><strong>인식 전 · 협회 용어 힌트 제공</strong><span>ABTC·TradePro·APEC 등 일반 받아쓰기에서 혼동되는 전문 용어 제시</span></li>
+<li><strong>음성 인식 · CLOVA Speech 적용</strong><span>음성 인식 엔진 5종 비교에서 오류율 5.8%, 목표 10% 이하를 충족한 유일한 엔진 선정</span></li>
+<li><strong>인식 후 · 사전 기반 표기 보정</strong><span>용어 66개·오인식 표기 189개를 활용한 협회 용어 정규화</span></li>
+<li><strong>음성 합성 · ElevenLabs 적용</strong><span>음성 28개 비교 후 선정, 용어 사전·읽는 말 규칙을 통한 발음 관리</span></li></ol></section>
+<section class="report-section"><h3>평가 결과·운영 보완</h3>
+<div class="stat-grid"><div><b>5.8%</b><span>음성 인식 오류율</span></div><div><b>4.00 / 5점</b><span>합성 음성 청취 평가</span></div><div><b>0.39초</b><span>첫 합성 음성 도착</span></div></div>
+<ul><li>엔진 장애 발생 시 타사 예비 엔진 자동 전환을 통한 응대 연속성 확보</li>
+<li>상담 녹음 69발화 기반 용어 보정 측정 · 전체 음성 인식 평가와 측정 대상 구분</li>
+<li>남은 과제: 사전 보정 과정에서 실제 발화를 다른 낱말로 치환하는 사례 보완</li></ul></section>
+<p class="src">엔진 선정 결과: 2026.12.3 · 협회 용어 보정 결과: 12/4 · 용어 보정 측정값 참고용</p><footer class="report-sources"><h3>근거 자료</h3><div class="pdf"><a href="docs/appendix5-voice-engine.pdf" target="_blank" rel="noopener">선정결과보고 PDF</a><a href="docs/appendix5-stt-comparison.pdf" target="_blank" rel="noopener">STT 비교 채점 PDF</a><a href="docs/appendix5-stt-results.csv" download>STT 엔진 결과 CSV</a><a href="docs/appendix5-tts-scores.csv" download>TTS 평가 점수 CSV</a><a href="docs/appendix6-term-correction.pdf" target="_blank" rel="noopener">용어 인식 보정 결과 보고 PDF</a><a href="docs/appendix6-term-dictionary-report.pdf" target="_blank" rel="noopener">용어 사전·읽는 말 보고서 PDF</a><a href="docs/appendix6-term-measurement.pdf" target="_blank" rel="noopener">용어 보정 측정 화면 PDF</a><a href="docs/appendix6-term-summary.csv" download>정리 요약 CSV</a><a href="docs/appendix6-stt-term-dictionary.csv" download>STT 용어 사전 CSV</a><a href="docs/appendix6-tts-reading-rules.csv" download>TTS 읽는 말 CSV</a><a href="docs/appendix6-listening-test.csv" download>듣기 시험 CSV</a></div><p class="src">PDF·보고서: 새 창에서 열기 · CSV: 내려받기</p></footer></div></article></template>
+<template id="appendix-5"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 5 · 답변</div><h2>매뉴얼 근거 검색·답변 신뢰도 검증</h2><p>근거 확보부터 답변 생성·오류 분석까지 연결한 RAG 검증</p></header><div class="report-body"><p class="report-summary">매뉴얼 근거에 기반한 답변 생성과 미사용 상담 기록 평가를 결합해 답변 신뢰도를 확인하고, 오답의 주요 원인인 정답 근거 검색 실패를 후속 개선 대상으로 도출</p>
+<section class="report-section"><h3>근거 기반 답변 구성</h3><ol class="steps">
+<li><strong>문의에 대응하는 매뉴얼 근거 검색</strong><span>FAQ 우선 확인과 매뉴얼 검색을 통한 답변 근거 확보</span></li>
+<li><strong>검색 근거를 활용한 답변 생성</strong><span>매뉴얼 내용 중심 안내와 필요한 정보·수치의 정확성 확인</span></li>
+<li><strong>미사용 기록 평가·검색 실패 분석</strong><span>개발에 사용하지 않은 상담 기록으로 답변 품질 확인 후 오답 원인 분류</span></li>
+</ol></section>
+<section class="report-section"><h3>검증 결과·개선 우선순위</h3>
+<div class="stat-grid"><div><b>432건</b><span>개발 미사용 시험 기록</span></div><div><b>0건</b><span>지어낸 답·틀린 숫자</span></div><div><b>70% 초과</b><span>보고서 기준 답변 성능</span></div></div>
+<ul><li>오답 대부분의 원인: 정답 근거 검색 실패</li><li>후속 개선 방향: 답변 생성에 앞선 근거 검색 품질 보완</li><li>12/10 답변 파트 평가와 12/14 모델 4종 재비교의 측정 조건 상이 · 결과 간 직접 비교 제한</li></ul></section>
+<p class="src">답변 파트 결과보고서 M05·M06 · 2026.12.10 · 상세 실험 이력: RAG 고도화 작업 로그</p><footer class="report-sources"><h3>근거 자료</h3><div class="pdf"><a href="docs/appendix7-rag-report.pdf" target="_blank" rel="noopener">답변파트 결과보고서 PDF</a><a href="docs/appendix7-rag-log.html" target="_blank" rel="noopener">RAG 고도화 작업 로그</a></div><p class="src">PDF·보고서: 새 창에서 열기 · CSV: 내려받기</p></footer></div></article></template>
+<template id="appendix-6"><article class="appendix-report"><header class="detail-heading"><div class="no">부록 6 · 팀 운영</div><h2>단계별 역할 분담·통합 개발 운영</h2><p>기능별 담당과 전 과정 연결을 결합한 17일 개발·검증 운영</p></header><div class="report-body"><p class="report-summary">PM의 전 과정 연결과 기능별 담당 개발을 병행하고, 통화 전체 흐름을 우선 연결한 뒤 측정·수정을 반복하는 방식으로 통합 개발 수행</p>
+<section class="report-section"><h3>기능별 책임·연결 지점</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">담당</th><th scope="col">책임 영역</th><th scope="col">통합 흐름 내 역할</th></tr></thead><tbody>
+<tr><th scope="row">장희주 · PM</th><td>전 과정 연결·본인확인·배포</td><td>기능 간 연결과 서비스 통합</td></tr>
+<tr><th scope="row">이나원</th><td>음성</td><td>고객 발화 인식과 음성 응답</td></tr>
+<tr><th scope="row">이현경</th><td>분류·보안</td><td>문의 판단과 보안 대응</td></tr>
+<tr><th scope="row">정주연</th><td>매뉴얼 답변</td><td>근거 검색과 안내 생성</td></tr>
+<tr><th scope="row">황주현</th><td>대시보드</td><td>상담사 업무 화면 연결</td></tr>
+</tbody></table></div></section>
+<section class="report-section"><h3>개발·검증 운영 방식</h3><ol class="steps">
+<li><strong>전체 응대 흐름 우선 연결</strong><span>음성·분류·답변·대시보드의 연결 지점 확보</span></li>
+<li><strong>기능별 분담 개발·통합</strong><span>담당 영역별 구현과 변경 사항 병합</span></li>
+<li><strong>통합 상태에서 측정·수정 반복</strong><span>실제 응대 흐름의 문제 확인과 재측정을 통한 보완</span></li></ol>
+<div class="stat-grid"><div><b>17일</b><span>11/26~12/12 개발 기간</span></div><div><b>1,205건</b><span>main 커밋</span></div><div><b>265건</b><span>병합 PR</span></div></div></section></div></article></template>
 <style>
 footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--sub);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
 footer img{height:22px;width:auto;display:block}
 footer .lg{display:flex;gap:10px;align-items:center}
-dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);width:100%;max-height:94vh;overflow:auto}
-@media(max-width:560px){dialog{max-width:100vw;max-height:100vh;margin:0;height:100%}dialog form{position:sticky;top:8px;z-index:1;padding:8px 8px 0}#lbt h3{font-size:20px}}
+html{scrollbar-gutter:stable}html:has(#lb[open]){overflow:hidden}
+dialog{border:1px solid var(--line);padding:0;background:var(--card);color:var(--ink);width:min(88vw,900px);max-width:900px;height:84vh;height:84dvh;max-height:900px;margin:auto;overflow:hidden;border-radius:20px;box-shadow:0 24px 90px rgba(8,25,55,.28)}
+dialog[open]{display:flex;flex-direction:column}
+@media(max-width:560px){dialog{width:92vw;max-width:92vw;height:86vh;height:86dvh;border-radius:16px}#lbt h3{font-size:20px}}
 dialog::backdrop{background:rgba(8,14,26,.86)}
 dialog img{display:block;width:100%;height:auto;border-radius:10px}
-.lbbox{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start;background:var(--card);color:var(--ink);border-radius:16px;padding:20px}
-@media(max-width:820px){.lbbox{grid-template-columns:minmax(0,1fr);padding:14px;gap:14px}}
-dialog form{text-align:right;margin-bottom:8px}
-dialog button{font:inherit;font-weight:700;color:#fff;background:var(--blue);border:0;border-radius:99px;padding:10px 18px;min-height:44px;cursor:pointer}
+.dialog-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex:none;min-height:66px;padding:10px 20px;background:var(--card);border-bottom:1px solid var(--line)}.dialog-label{font-size:14px;font-weight:750;color:var(--deep)}
+.dialog-toolbar form{margin:0;flex:none}.dialog-toolbar button{display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:var(--soft);border:0;border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}.dialog-toolbar button:hover{background:var(--blue);color:#fff}.dialog-toolbar button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.dialog-toolbar svg{width:16px;height:16px}
+#lbt{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#a5bbd9 transparent}
+#lbt::-webkit-scrollbar{width:7px}#lbt::-webkit-scrollbar-track{background:transparent}#lbt::-webkit-scrollbar-thumb{background:#a5bbd9;border:2px solid var(--card);border-radius:10px}#lbt::-webkit-scrollbar-thumb:hover{background:#6e94c7}#lbt::-webkit-scrollbar-button{display:none;width:0;height:0}
+.appendix-report{background:var(--card);color:var(--ink)}
+.detail-heading{padding:28px 28px 22px;background:var(--soft);border-bottom:1px solid var(--line)}.detail-heading h2{font-size:27px;line-height:1.35;margin:8px 0 10px}.detail-heading p{margin:0;font-size:14px;color:var(--sub)}
+.report-body{padding:24px 28px 28px}.report-summary{margin:0;padding:16px 18px;border-left:4px solid var(--blue);background:var(--bg);font-size:16px;font-weight:650;line-height:1.8}
+.report-section{padding-top:26px}.report-section+.report-section{border-top:1px solid var(--line);margin-top:26px}.report-section h3,.report-sources h3{font-size:19px;line-height:1.4;margin:0 0 14px}.report-section ul{margin:0;padding-left:20px}.report-section li{margin:8px 0;font-size:15px}
+.table-scroll{overflow-x:auto;margin:14px 0;max-width:100%;scrollbar-width:thin;scrollbar-color:#a5bbd9 transparent}.table-scroll::-webkit-scrollbar{height:6px}.table-scroll::-webkit-scrollbar-thumb{background:#a5bbd9;border-radius:8px}.table-scroll::-webkit-scrollbar-button{display:none}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}caption{text-align:left;font-size:13px;color:var(--sub);margin-bottom:10px}th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead th{background:var(--soft);font-weight:750;white-space:nowrap}tbody th{font-weight:650;min-width:108px}td{min-width:82px}.needs-work{background:light-dark(#fff6df,#3a301c)}
+.concurrency-figure{padding:0;margin:16px 0 0}.concurrency-viewport{width:100%;overflow:hidden;background:#edf4ff;border:1px solid var(--line);border-radius:12px;padding:12px}.concurrency-figure figcaption a{color:var(--blue);font-weight:700;text-decoration:none}.concurrency-figure figcaption a:hover{text-decoration:underline}
+.report-note{padding:12px 14px;background:var(--bg);border-radius:8px;color:var(--sub);font-size:13px;line-height:1.8;margin:16px 0 0}.steps{list-style:none;counter-reset:step;padding:0;margin:0;display:grid;gap:12px}.steps li{counter-increment:step;position:relative;padding:0 0 0 42px;min-height:38px;margin:0}.steps li::before{content:counter(step);position:absolute;left:0;top:0;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--soft);color:var(--blue);font-weight:800}.steps strong{display:block;font-size:15px}.steps span{display:block;color:var(--sub);font-size:14px;margin-top:3px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.stat-grid>div{padding:16px 12px;background:var(--soft);border-radius:10px}.stat-grid b{display:block;font-size:23px;color:var(--blue);line-height:1.3}.stat-grid span{display:block;font-size:12px;color:var(--sub);margin-top:6px}
+.report-sources{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 0;font-size:14px;color:var(--ink)}.report-sources .pdf{margin-top:0}.source-figure{border:1px solid var(--line);border-radius:10px;margin-top:16px}.source-figure summary{padding:12px 16px;cursor:pointer;font-size:14px;font-weight:700;color:var(--blue)}figure{margin:0;padding:0 12px 12px}figcaption{font-size:12px;color:var(--sub);padding-top:10px}
+@media(max-width:560px){.dialog-toolbar{padding:8px 14px;min-height:60px}.detail-heading{padding:20px 18px}.detail-heading h2{font-size:22px}.report-body{padding:18px}.report-summary{padding:12px;font-size:14px}.report-section h3{font-size:18px}.stat-grid{gap:6px}.stat-grid>div{padding:12px 8px}.stat-grid b{font-size:19px}th,td{padding:10px;font-size:13px}}
 </style>
 <footer><div class="wrap">
   <p style="margin:0">KITA 무역 AX마스터 2기 1조</p>
   <div class="lg"><span class="logochip"><img src="assets/kita.png" alt="한국무역협회"></span><span class="logochip"><img src="assets/cccallcall.png" alt="시시콜콜"></span></div>
 </div></footer>
 
-<dialog id="lb" aria-label="부록 상세"><form method="dialog"><button>닫기</button></form><div class="lbbox"><img id="lbi" alt=""><div id="lbt"></div></div></dialog>
-
+<dialog id="lb" aria-labelledby="detail-title"><div class="dialog-toolbar"><span class="dialog-label">부록 상세</span><form method="dialog"><button aria-label="부록 상세 닫기"><span>닫기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div><div id="lbt" tabindex="0" role="region" aria-labelledby="detail-title"></div></dialog>
 <script>
 {
-  const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbt = document.getElementById('lbt');
-  document.querySelectorAll('.ap button').forEach(b => b.addEventListener('click', () => {
-    lbt.replaceChildren(b.nextElementSibling.cloneNode(true));
-    lbi.src = 'img/appendix-' + b.dataset.i + '.jpg';
-    lbi.alt = b.querySelector('img').alt;
-    try { lb.showModal(); } catch (e) { lb.setAttribute('open', ''); }
-  }));
-  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
-  document.querySelectorAll('.ap').forEach(s => {
-    const b = s.querySelector('button');
-    b.setAttribute('aria-label', s.querySelector('.no').textContent + ' 상세 보기');
-    s.addEventListener('click', e => { if (!e.target.closest('button')) b.click(); });
+  const lb = document.getElementById('lb'), lbt = document.getElementById('lbt');
+  const diagramObserver = new ResizeObserver(entries => {
+    entries.forEach(entry => {
+      const diagram = entry.target.querySelector('.conc');
+      if (diagram) diagram.style.zoom = Math.min(1, entry.contentRect.width / 896);
+    });
   });
+  lb.addEventListener('close', () => diagramObserver.disconnect());
+  document.querySelectorAll('.cover').forEach(button => button.addEventListener('click', () => {
+    lbt.replaceChildren(document.getElementById('appendix-' + button.dataset.appendix).content.cloneNode(true));
+    lbt.querySelector('h2').id = 'detail-title';
+    lb.querySelector('.dialog-label').textContent = lbt.querySelector('.no').textContent;
+    diagramObserver.disconnect();
+    lb.showModal();
+    lbt.querySelectorAll('.concurrency-viewport').forEach(viewport => diagramObserver.observe(viewport));
+    lbt.scrollTop = 0;
+  }));
+  lb.addEventListener('click', event => { if (event.target === lb) lb.close(); });
+  document.querySelectorAll('.ap').forEach(card => card.addEventListener('click', event => {
+    if (!event.target.closest('button, a')) card.querySelector('button').click();
+  }));
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('nav a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-    const t = document.querySelector(a.getAttribute('href'));
-    if (!t) return;
-    e.preventDefault();
-    t.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
-    try { history.replaceState(null, '', a.getAttribute('href')); } catch (err) {}
+  document.querySelectorAll('nav a[href^="#"]').forEach(link => link.addEventListener('click', event => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+    try { history.replaceState(null, '', link.getAttribute('href')); } catch (error) {}
   }));
 }
 </script>

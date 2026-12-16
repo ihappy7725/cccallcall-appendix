@@ -1,0 +1,55 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>동시 처리 구조와 소요 시간</title><link rel="stylesheet" href="../assets/concurrency-diagram.css"><style>@font-face{font-family:"Noto Sans KR";src:url(../assets/noto-sans-kr.ttf) format("truetype");font-weight:100 900;font-display:swap}body{margin:0;padding:24px;background:#edf4ff;font-family:"Noto Sans KR",sans-serif}h1{font-size:24px;color:#17305f;margin:0 0 24px}main{width:896px;margin:auto}.conc{padding:0}a{color:#1558b8}</style></head><body><main><h1>분류·FAQ·매뉴얼 검색 동시 출발, 먼저 준비된 답 사용</h1><div class="conc"><div class="cc-map">
+      <svg class="cc-wires" viewBox="0 0 896 292" aria-hidden="true">
+        <defs><marker id="concurrency-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7fb2f2"/></marker></defs>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H136V46H146" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H146" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:500" d="M124 146H136V246H146" marker-end="url(#concurrency-arrow)"/>
+        <circle class="pop" style="--t:450" cx="136" cy="146" r="4"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 46H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 146H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:900" d="M498 246H510V92H520" marker-end="url(#concurrency-arrow)"/>
+        <path class="draw" pathLength="1" style="--t:1200" d="M718 92H738" marker-end="url(#concurrency-arrow)"/>
+      </svg>
+      <div class="cc-nd" style="--c:var(--k-stt);left:0;top:80px;width:124px;height:132px"><h4><i>1</i>통화 인입</h4><p>고객 말 → 글자<br>CLOVA Speech<br>협회 용어 보정</p><b class="cc-tm">약 1.3초</b></div>
+      <div class="cc-nd" style="--c:var(--k-cls);left:148px;top:0;width:350px;height:92px"><h4><i>2</i>문의 분류<b>약 3.5초</b></h4><p>상담 유형 20종 분류 → AI가 답해도 되는 문의인지 판단</p><p class="cc-tg"><span>LLM 유형 분류</span><span class="cc-j">Jev 답변 가능 Y/N</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-faq);left:148px;top:100px;width:350px;height:92px"><h4><i>3-1</i>FAQ 카드 확인<small>빈출 문의</small><b>약 3.3초</b></h4><p>임베딩으로 뜻이 비슷한 FAQ 카드 후보를 찾고 → LLM이 1회 확인 → 맞으면 빠른 답</p><p class="cc-tg"><span>임베딩</span><span>FAQ 카드</span><span>LLM 확인</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-rag);left:148px;top:200px;width:350px;height:92px"><h4><i>3-2</i>매뉴얼 검색 RAG<small>그 외 문의</small><b>약 9.0초</b></h4><p>경로 판단 → BM25로 본문 근거 3개 + FAQ 1개 → LLM 답 생성 → 근거·숫자 검증</p><p class="cc-tg"><span class="cc-j">Jev 경로 판단</span><span>BM25 키워드 검색</span><span>LLM 답 생성</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-fix);left:522px;top:0;width:196px;height:184px"><h4><i>4</i>답변 확정</h4><ul class="bl"><li>FAQ 카드 답이 있으면 바로 사용</li><li>없으면 RAG 답 사용</li><li>개인 조회·민원 건이면 미리 만든 답 폐기</li><li>상담사 연결 시 이관 부서 판단</li></ul><p class="cc-tg"><span class="cc-j">Jev 이관 부서</span></p></div>
+      <div class="cc-nd" style="--c:var(--k-tts);left:740px;top:22px;width:156px;height:140px"><h4><i>5</i>음성 안내</h4><p>글자 → 목소리<br>ElevenLabs Anna Kim<br>숫자·영어를 읽는 말로 변환</p><b class="cc-tm">첫 소리 약 0.4초</b></div>
+      <div class="cc-gl">
+        <p><b class="cc-j">Jev</b>문장을 쓰지 않고 정해진 보기 중 하나만 고르는 판단 전용 모델 (1회 약 0.2초)</p>
+        <p><b>임베딩</b>뜻이 비슷한 질문 찾기 · <b>BM25</b>같은 단어로 본문 찾기</p>
+        <p>답을 기다리는 동안 0.6초가 지나면 "네, 확인해 보겠습니다"로 먼저 반응</p>
+      </div>
+    </div>
+    <div class="card cc-tl">
+      <div class="ctitle">한 턴 소요 시간 (중간값) <span>텍스트 자동 시험(분류·답변 단계) 측정값 + 음성 인식·첫 소리 별도 측정값을 이어 붙인 추정</span></div>
+      <div class="cc-rows">
+        <div class="cc-row"><p class="cc-lab"><b>처음 (12/7)</b><small>분류가 끝난 뒤 답변 시작</small></p><div class="cc-trk">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1000">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:6.1;--t:1120">분류 6.1초</span>
+          <span class="cc-bar gx" style="--c:var(--k-rag);--s:7.4;--w:5.7;--t:1660">답변 만들기</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:13.1;--w:.4;--t:2180"></span>
+          <b class="cc-tot fade" style="--s:13.5;--t:2250">약 13.5초</b>
+        </div></div>
+        <div class="cc-row"><p class="cc-lab"><b>지금 · FAQ 카드로 답할 때</b><small>12/11, 답변의 54%</small></p><div class="cc-trk" style="--n:2">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1300">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:3.5;--t:1420">분류 3.5초</span>
+          <span class="cc-bar gx cc-lt" style="--c:var(--k-fix);--s:4.8;--w:2.8;--t:1740">나머지 판단·확정</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:7.6;--w:.4;--t:1990"></span>
+          <b class="cc-tot fade" style="--s:8;--t:2060">약 8초</b>
+          <span class="cc-bar gx cc-lt" style="--y:1;--c:var(--k-faq);--s:1.3;--w:3.3;--t:1420">FAQ 카드 확인 3.3초</span>
+          <span class="cc-bar cc-ghost fade" style="--y:1;--c:var(--k-rag);--s:4.6;--w:5.7;--t:1740">RAG (필요 없으면 버림)</span>
+        </div></div>
+        <div class="cc-row"><p class="cc-lab"><b>지금 · 매뉴얼 검색으로 답할 때</b><small>12/11</small></p><div class="cc-trk" style="--n:2">
+          <span class="cc-bar gx" style="--c:var(--k-stt);--s:0;--w:1.3;--t:1600">STT</span>
+          <span class="cc-bar gx" style="--c:var(--k-cls);--s:1.3;--w:3.5;--t:1720">분류 3.5초</span>
+          <span class="cc-bar gx cc-lt" style="--c:var(--k-fix);--s:10.3;--w:4.2;--t:2540">나머지 판단·확정</span>
+          <span class="cc-bar gx" style="--c:var(--k-tts);--s:14.5;--w:.4;--t:2900"></span>
+          <b class="cc-tot fade" style="--s:14.9;--t:2970">약 15초</b>
+          <span class="cc-bar gx" style="--y:1;--c:var(--k-rag);--s:1.3;--w:9;--t:1720">RAG 9.0초 (분류와 동시 진행)</span>
+        </div></div>
+      </div>
+      <div class="cc-ax"><span style="--s:0">0초</span><span style="--s:2">2초</span><span style="--s:4">4초</span><span style="--s:6">6초</span><span style="--s:8">8초</span><span style="--s:10">10초</span><span style="--s:12">12초</span><span style="--s:14">14초</span><span style="--s:16">16초</span></div>
+      <div class="key"><span style="--c:var(--k-stt)"><i></i>음성 인식</span><span style="--c:var(--k-cls)"><i></i>분류</span><span style="--c:var(--k-faq)"><i></i>FAQ 카드 확인</span><span style="--c:var(--k-rag)"><i></i>매뉴얼 RAG</span><span style="--c:var(--k-fix)"><i></i>이관·조회 판단, 답 확정</span><span style="--c:var(--k-tts)"><i></i>첫 소리(TTS)</span><em>처음 = 12/7 한 턴 중간값 11.8초 + 음성 앞뒤 시간</em></div>
+    </div></div></main></body></html>
